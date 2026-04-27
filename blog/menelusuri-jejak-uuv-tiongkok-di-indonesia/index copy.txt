@@ -1,0 +1,152 @@
+---
+author: Ibrahim Fadhil Djauhari
+title: "Menelusuri Pola Penemuan Terduga UUV/UUV Tiongkok di Indonesia"
+description: "Sejak 2019, lima wahana terduga UUV/UUV Tiongkok telah ditemukan di Indonesia, apa polanya?"
+date: "2026-04-09"
+keywords: ["maritime robotics","underwater robotics"]
+tags: 
+  - "indonesian"
+  - "professional"
+  - "highlight"
+language: "indonesian"
+thumbnail: "/blog/merakit-rangkaian-mengarungi-lautan.jpg"
+---
+
+Minggu ini, hari Senin, 6 April 2026, telah ditemukan wahana yang diduga *Autonomous/Unmanned Underwater Vehicle* (AUV/UUV) milik Tiongkok di pulau Gili Trawangan, Lombok. Dengan kasus terbaru ini, lima wahana serupa telah ditemukan di Indonesia sejak tahun 2019. Satu atau dua bisa saja kebetulan. Namun saat sudah lima kali berulang, apakah ada pola dibaliknya?
+
+## Linimasa Penemuan UUV di Indonesia
+
+{Lengkapin detail tentang waktu penemuan (jam dan tanggal), siapa yang menemukan, lokasi penemuan, kondisi wahana saat ditemukan, dan tindak lanjut oleh aparat setelah wahana ditemukan}
+
+Pulau Poto, 2019 [^3]
+Pulau Masalembu, 2020 [^4]
+Pulau Selayar, 2020 [^5]
+
+### Kepulauan Anambas, Kepulauan Riau — 19 Januari 2021
+
+{{<img caption="Penemuan wahana di Kepulauan Selayar (2020)"
+source="[Warta Kepri](https://wartakepri.co.id/2021/01/20/heboh-warga-desa-air-putih-anambas-temukan-benda-mirip-roket-pelacak/)"
+src="https://wartakepri.co.id/wp-content/uploads/2021/01/Roket-Pantai-Anambas.jpg" >}}
+
+Warga Desa Air Putih, Siantan Timur, menemukan benda silindris biru di tepi pantai. Sekitar 1,5 meter panjangnya, 25 kg beratnya. Yang membuatnya menarik: ada baling-baling kecil empat daun di salah satu ujungnya, dengan plat logam berlabel aksara Mandarin. Catnya tergores tapi tidak banyak biota laut yang menempel — artinya wahana ini tidak terlalu lama di dalam air sebelum ditemukan [^6].
+
+Pulai Gili Trawangan, 2026 [^7]
+
+## Identifikasi Jenis UUV yang Ditemukan
+
+Terdapat tiga jenis UUV yang dapat diidentifikasi dari kelima penemuan terduga UUV di Indonesia. Ketiga jenis UUV ini dapat dikelompokkan menjadi UUV pasif dan aktif.
+
+### UUV Sea Wing (2019--2020)
+Wahana yang ditemukan pada tahun 2019--2020 diduga UUV Sea Wing (Haiyi) berdasarkan kesamaan fisik dengan wahana yang ditemukan [^8].
+
+<!-- GAMBAR UUV SEA WING -->
+
+Spesifikasi Sea Wing [^1]:
+|Spesifikasi|Nilai|
+|---|---|
+|Dimensi| Hull diameter 22 cm, vehicle length 2 m, wing span 120 cm|
+|Berat| 65 kg|
+|Kedalaman| rating 1200 m|
+|Baterai| Lithium primary batteries or Lithium secondary batteries|
+|Jangkauan| > 500 km|
+|Sensor Komunikasi| RF modem and Iridium satellite|
+|Sensor Navigasi| GPS, altimeter, TCM|
+|Sensor Ilmiah| CTD|
+
+UUV ini digunakan untuk {kegunaan UUV}. UUV ini bisa bergerak jauh dengan metode *gliding* yang efisien tanpa perlu memakai *propeller*. UUV ini dikelompokkan sebagai UUV aktif karena dapat bergerak secara otonom.
+
+### Wahana Misteri (2021)
+Beberapa fitur di wahana yang ditemukan tahun 2021 memiliki kemiripan dengan wahana *profiling float* atau biasa dikenal dengan *argo float* [^9]. Namun, tidak ditemukan tipe wahana spesifik yang memiliki kesamaan signifikan dengan wahana di pulau Anambas.
+
+Namun, beberapa fitur wahana ini tidak sesuai dengan desain *profiling float* pada umumnya. Pertama, wahana yang ditemukan menggunakan *propeller* di ujung bawahnya. *Profiling float* umumnya bergerak naik dan turun dalam air dengan mengendalikan keterapungannya menggunakan *buoyancy engine*, bukan *propeller*. {Kasih penjelasan buoyancy engine kendali gaya apung dengan pompa fluida dari dan ke eksternal bladder}
+
+### *Sub-buoy* (2026)
+
+<!-- GAMBAR SUB BUOY -->
+
+Wahana yang ditemukan pada tahun 2026 diduga merupakan *Real-time Transmission Sub-buoy* dari Qingdao Haishan Marine Technology Co., Ltd. [^10][^11]. Wahana *sub-buoy* dipasang statis ke dasar laut dengan *mooring line*. Wahana ini dilengkapi dengan sensor ADCP, CTD, dan modul transmisi data menggunakan satelit. Wahana ini mentransmisikan data dengan *surfacing* setiap periode tertentu, atau dengan meluncurkan *untethered communication buoy* yang membawa data hasil pembacaan ke permukaan laut.
+
+Wahana misteri dan *sub-buoy* dikelompokkan menjadi UUV pasif karena didesain untuk beroperasi diam di tempat.
+
+## Menelusuri Pola Penemuan UUV
+
+<!-- GAMBAR PETA -->
+
+{Red markers are passive UUVs, orange are active UUVs. The orange is the maximum radius of the Sea Wing UUV (500km). ALKI I and ALKI II is visualized in blue and purple, respectively.}
+
+Saat dipetakan, kelima penemuan terduga UUV bisa dikelompokkan ke perairan sisi barat (2019, 2021) dan timur (2020, 2026) Indonesia. Penemuan kelimat terduga UUV berada di dekat jalur Arus Lintas Kapal Indonesia (ALKI).
+
+### ALKI
+
+ALKI adalah jalur yang boleh dilewatin kapal-kapal asing sesuai dengan regulasi (PP no.37 tahun 2002). Aturannya diantara lain:
+
+{PLACEHOLDER, JELASIN SINGKAT ATURAN KAPAL ASING UNTUK LEWAT ALKI DAN JARAK SIMPANG MAKSIMUM DARI ALKI}
+
+### Jangkauan UUV Aktif
+
+Kelima penemuan wahana berada dalam jarak 18--360km dari ALKI (ALKI I dan ALKI II). Dengan jangkauan maksimum 500km, ketiga terduga UUV Sea Wing tersebut mungkin diluncurkan dari kapal yang bergerak melintasi ALKI I dan ALKI II. Secara peraturan, kapal yang melintasi ALKI harus selalu bergerak kecuali dalam kondisi darurat. Namun, terdapat contoh nyata peluncuran UUV dari kapal yang sedang bergerak. Salah satunya adalah peluncuran UUV dari kapal selam yang bergerak yang dilakukan L3Harris dengan sistem *Torpedo Tube Launch and Recovery* [^2]. Jarak 500km dari ketiga titik penemuan terduga UUV Sea Wing juga menjangkau area di luar laut teritorial Indonesia, namun masih dalam Zona Ekonomi Eksklusif (ZEE) Indonesia.
+
+### Penempatan UUV Pasif
+
+UUV pasif tidak bisa bergerak dan harus dipasang di tempatnya secara langsung menggunakan kapal. Koordinat lokasi penemuan *sub-buoy* secara spesifik tidak diketahui, namun pulau Gili Trawangan berjarak hanya sekitar 18.2km dari titik terdekat di garis ALKI II. Ini adalah penemuan UUV dengan jarak paling dekat ke ALKI.
+
+*Profiling float* ditemukan di pulau Anambas yang berjarak sekitar 160km dari titik terdekat di garis ALKI I. Namun pulau Anambas berjarak hanya sekitar 61km dari titik terdekat batas laut teritorial Indonesia, titik terdekat ini termasuk dalam area ZEE Indonesia dan Malaysia. Kapal asing boleh untuk beroperasi di ZEE dengan aturan tertentu (utamanya tidak boleh ngambil sumber daya di ZEE) {PLEASE VALIDATE THE ACCURACY OF THIS}.
+
+### Topografi ALKI I dan ALKI II
+
+ALKI I: Koridor Paparan Dangkal (Sunda Shelf)
+
+    Karakteristik Topografi: Terdiri dari landas kontinen yang luas dan relatif datar. Batimetri didominasi oleh perairan dangkal yang secara geologis merupakan bagian dari Paparan Sunda.
+
+    Kedalaman: Rata-rata berkisar antara 40 hingga 100 meter. Selat Karimata dan Laut Jawa memiliki dasar laut yang didominasi sedimen lumpur dan pasir dengan variasi kedalaman yang minim.
+
+    Implikasi Taktis: * Deteksi: Navigasi bawah air sangat sulit dilakukan secara klandestin bagi kapal selam besar (SSN/SSBN) karena keterbatasan ruang vertikal. Pantulan akustik dari dasar laut dangkal mempermudah deteksi sonar aktif dari kapal permukaan.
+
+        Penggunaan UUV: Penemuan Sea Wing di Bangka (2019) bertujuan untuk memetakan jalur-jalur sempit dan rintangan bawah laut guna mencari celah navigasi di perairan yang sangat terbatas ini.
+
+ALKI II: Koridor Palung Dalam (Deep-Sea Trench)
+
+    Karakteristik Topografi: Jalur ini membelah garis Wallace dan dicirikan oleh kontur yang sangat curam, palung laut dalam, dan aktivitas vulkanik bawah laut. Merupakan koridor oseanografi utama bagi Arus Lintas Indonesia (Arlindo).
+
+    Kedalaman: Sangat kontras dengan ALKI I. Selat Makassar memiliki kedalaman melebihi 2.000 meter, dan Selat Lombok mencapai lebih dari 1.000 meter. Perairan ini langsung terhubung dengan cekungan dalam di Laut Flores dan Samudra Hindia.
+
+    Implikasi Taktis:
+
+        Stealth: Merupakan rute utama bagi kapal selam nuklir karena kedalamannya memungkinkan kapal menyelam sepenuhnya tanpa risiko terdeteksi secara visual atau radar.
+
+        Shadow Zones: Kedalaman ekstrem menciptakan lapisan termoklin dan haloklin yang tebal. Lapisan ini membiaskan gelombang suara, menciptakan "zona bayangan" akustik tempat kapal selam dapat bersembunyi dari deteksi sonar.
+
+        Penggunaan UUV/Mooring: Penemuan di Masalembu, Selayar (2020), dan Gili Trawangan (2026) menargetkan pemetaan internal waves dan profil arus di chokepoint laut dalam untuk menjamin keamanan navigasi aset strategis di bawah lapisan termoklin.
+
+## Kesimpulan
+
+{Tulis kesimpulan berdasarkan tulisan ini.}
+
+## Refleksi
+
+Terlepas dari implikasi geopolitik, sebagai *engineer* aku salut dengan perkembangan wahana bawah laut dari Tiongkok.
+
+Indonesia perlu mengembangkan teknologi bawah laut, khususnya AUV/UUV dan metode untuk mendeteksinya. Perkembangan teknologi robot bawah laut penting untuk menjaga keamanan dan pertahanan lautan Indonesia.
+
+[^1]: Yu, Jc., Zhang, Aq., Jin, Wm. et al. Development and experiments of the Sea-Wing underwater glider. China Ocean Eng 25, 721–736 (2011). https://doi.org/10.1007/s13344-011-0058-x
+
+[^2]: IM Integrated Mission Systems Jul 20, Im, Systems, I. M., & 20, J. (2023). Successful Launch and Recovery of Autonomous Underwater Vehicle from Underway Submarine. Retrieved from https://www.l3harris.com/newsroom/editorial/2023/07/successful-launch-and-recovery-autonomous-underwater-vehicle-underway 
+
+[^3]: Sutton, H. I. (2020). Chinese Submarine Drone Discovered Near Gateway To Indian Ocean. Retrieved from https://www.navalnews.com/naval-news/2020/12/chinese-submarine-drone-discovered-near-gateway-to-indian-ocean/
+
+[^4]: Benda Mirip Rudal Gegerkan Nelayan Masalembu Sumenep. (2020) Retrieved from https://portalmadura.com/benda-mirip-rudal-gegerkan-nelayan-masalembu-sumenep-218981/
+
+[^5]: Indonesian fisher finds drone submarine on possible covert mission. (2020). Retrieved from https://www.theguardian.com/world/2020/dec/31/indonesian-fisher-finds-drone-submarine-on-possible-covert-mission#:~:text=A%20fisherman%20in%20Selayar%20Island,pic.twitter.com%2FRAiX8Xw2BK
+
+[^6]: Wartakepri (2021). Heboh Warga Desa Air Putih Anambas Temukan Benda Mirip Roket. Retrieved from https://wartakepri.co.id/2021/01/20/heboh-warga-desa-air-putih-anambas-temukan-benda-mirip-roket-pelacak/
+
+[^7]: https://x.com/LembagaKERIS/status/2041111833315307781
+
+[^8]: Chinese-Sea-Wing-Submarine-Drone. (2021). Retrieved from https://www.hisutton.com/Chinese-Sea-Wing-Submarine-Drone.html
+
+[^9]: Object-found-on-Indonesian-beach. (2021). Retrieved from https://www.hisutton.com/Object-found-on-Indonesian-beach.html
+
+[^10]: Chinese Underwater sensor found in Indonesia. (2026). Retrieved from https://www.hisutton.com/Chinese-Moored-Underwater-Sensor.html
+
+[^11]: Chen, S., Li, X. (2022). Underwater Information Sensing Technology. In: Cui, W., Fu, S., Hu, Z. (eds) Encyclopedia of Ocean Engineering. Springer, Singapore. https://doi.org/10.1007/978-981-10-6946-8_295
+
