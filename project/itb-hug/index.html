@@ -1,285 +1,188 @@
 <!DOCTYPE html>
-<html lang="en" itemscope itemtype="http://schema.org/WebPage"><head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("ibrafdj-theme")}catch(e){}if(t!=="light"&&t!=="dark")t="dark";d.setAttribute("data-theme",t);document.addEventListener("DOMContentLoaded",function(){var c=t==="dark"?"#061A2B":"#DCEFF6";document.querySelectorAll('meta[name="theme-color"]').forEach(function(m){m.setAttribute("content",c)})})})();</script>
+  <title>Hybrid Underwater Glider (ITB-HUG)</title>
+  <meta name="description" content="Navigation, guidance, and control for an AUV that glides to a survey site on little power, then switches to thrusters to survey it.">
+  <meta name="author" content="Ibrahim Fadhil Djauhari">
+  <meta name="theme-color" content="#061A2B">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="canonical" href="https://ibrafdj.com/project/itb-hug/">
 
-  <link rel="icon" href="/favicon.ico">
 
-  <title>
-  Hybrid Underwater Glider (HUG) - Ibrahim Fadhil Djauhari&#39;s Website
-  </title>
-  <meta name="description" content="Developed the navigation, guidance, and control systems of an AUV with two modes of movement" />
-  <meta name="author" content="Ibrahim Fadhil Djauhari" />
-  <meta name="generator" content="Hugo 0.152.2"><link
-    rel="stylesheet"
-    href="https://ibrafdj.com/css/styles.min.d20deeafd2c323d441e629447ca82590829c6ccff6af17bc72df86b9d4124e0e.css"
-    integrity="sha256-0g3ur9LDI9RB5ilEfKglkIKcbM/2rxe8ct+GudQSTg4="
-    crossorigin="anonymous"
-  />
-  
-  
-
-  <meta property="og:url" content="https://ibrafdj.com/project/itb-hug/">
-  <meta property="og:site_name" content="ibrafdj">
-  <meta property="og:title" content="Hybrid Underwater Glider (HUG)">
-  <meta property="og:description" content="Developed the navigation, guidance, and control systems of an AUV with two modes of movement">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="project">
-    <meta property="article:published_time" content="2020-01-01T00:00:00+00:00">
-    <meta property="article:modified_time" content="2020-01-01T00:00:00+00:00">
+  <meta name="generator" content="Hugo 0.171.0">
+  <link rel="stylesheet" href="/css/ibrafdj.min.b046c46d833097080a0cbcf42756eadd18ee5fb74daf563c2439c0290ef09f837868adbe1f0bb03863807a771a1a0aaa.css" integrity="sha384-sEbEbYMwlwgKDLz0J1bq3RjuX7dNr1Y8JDnAKQ7wn4N4aK2&#43;HwuwOGOAencaGgqq" crossorigin="anonymous">
+  <link rel="preload" href="/brand/fonts/AlbertSans-Variable.d21f38292efde05927d8100333ecc4c34ccb4fdc9ce41518e984c42dc17d7f2a.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/brand/fonts/Inter-Variable.e8ea8f369c6bdba84b1498c5324060f257e8da97dc0d71e9f6664436de698f0e.woff2" as="font" type="font/woff2" crossorigin>
 
   
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Hybrid Underwater Glider (HUG)">
-  <meta name="twitter:description" content="Developed the navigation, guidance, and control systems of an AUV with two modes of movement">
+<meta property="og:site_name" content="Ibrahim Fadhil Djauhari">
+<meta property="og:title" content="Hybrid Underwater Glider (ITB-HUG)">
+<meta property="og:description" content="Navigation, guidance, and control for an AUV that glides to a survey site on little power, then switches to thrusters to survey it.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ibrafdj.com/project/itb-hug/">
+<meta property="og:image" content="https://ibrafdj.com/project/itb-hug.jpg">
+<meta property="og:image:alt" content="The ITB hybrid underwater glider gliding mid-water in a pool">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2020-01-01T00:00:00Z">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hybrid Underwater Glider (ITB-HUG)">
+<meta name="twitter:description" content="Navigation, guidance, and control for an AUV that glides to a survey site on little power, then switches to thrusters to survey it.">
+<meta name="twitter:image" content="https://ibrafdj.com/project/itb-hug.jpg">
 
   
-  <meta itemprop="name" content="Hybrid Underwater Glider (HUG)">
-  <meta itemprop="description" content="Developed the navigation, guidance, and control systems of an AUV with two modes of movement">
-  <meta itemprop="datePublished" content="2020-01-01T00:00:00+00:00">
-  <meta itemprop="dateModified" content="2020-01-01T00:00:00+00:00">
-  <meta itemprop="wordCount" content="463">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://ibrafdj.com/#person","@type":"Person","affiliation":{"@type":"CollegeOrUniversity","name":"University of Southampton","url":"https://www.southampton.ac.uk/"},"alternateName":["Ibrahim Djauhari","Ibrahim Fadhil","ibrafdj"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Institut Teknologi Bandung","url":"https://www.itb.ac.id/"},{"@type":"CollegeOrUniversity","name":"University of Southampton","url":"https://www.southampton.ac.uk/"}],"description":"PhD researcher at the University of Southampton","funding":[{"@type":"Grant","funder":[{"@type":"Organization","name":"LPDP (Indonesia Endowment Fund for Education Agency)"},{"@type":"Organization","name":"Southampton Marine and Maritime Institute (SMMI)"},{"@type":"Organization","name":"Sonardyne International Ltd"}],"name":"PhD funding"},{"@type":"Grant","funder":[{"@type":"Organization","name":"LPDP (Indonesia Endowment Fund for Education Agency)"}],"name":"LPDP scholarship, MSc"}],"image":"https://ibrafdj.com/ibra.jpg","jobTitle":"Underwater robotics engineer","knowsAbout":["Underwater robotics","Autonomous underwater vehicles","Subsea cable inspection","Underwater gliders","Remotely operated vehicles"],"name":"Ibrahim Fadhil Djauhari","sameAs":["https://www.linkedin.com/in/ibrafdj/","https://github.com/ibrafdj","https://scholar.google.com/citations?user=LwwjG_IAAAAJ","https://orcid.org/0009-0007-0754-742X","https://ieeexplore.ieee.org/author/977952173915807","https://x.com/ibrafdj"],"url":"https://ibrafdj.com/"},{"@id":"https://ibrafdj.com/#website","@type":"WebSite","alternateName":["ibrafdj","ibrafdj.com"],"inLanguage":["en-GB","id"],"name":"Ibrahim Fadhil Djauhari","publisher":{"@id":"https://ibrafdj.com/#person"},"url":"https://ibrafdj.com/"},{"@id":"https://ibrafdj.com/project/itb-hug/#article","@type":"Article","author":{"@id":"https://ibrafdj.com/#person"},"dateModified":"2020-01-01","datePublished":"2020-01-01","description":"Navigation, guidance, and control for an AUV that glides to a survey site on little power, then switches to thrusters to survey it.","headline":"Hybrid Underwater Glider (ITB-HUG)","image":"https://ibrafdj.com/project/itb-hug.jpg","inLanguage":"en-GB","isPartOf":{"@id":"https://ibrafdj.com/#website"},"mainEntityOfPage":"https://ibrafdj.com/project/itb-hug/","publisher":{"@id":"https://ibrafdj.com/#person"},"url":"https://ibrafdj.com/project/itb-hug/"}]}</script>
 
-  
 
-  
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-B6EJ8EYGWV"></script>
-      <script>
-        var doNotTrack = false;
-        if ( false ) {
-          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
-          var doNotTrack = (dnt == "1" || dnt == "yes");
-        }
-        if (!doNotTrack) {
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-B6EJ8EYGWV');
-        }
-      </script>
 </head>
-<body class="dark:bg-gray-800 dark:text-white relative flex flex-col min-h-screen"><header class="container flex justify-between md:justify-between gap-4 flex-wrap p-6 mx-auto relative max-w-ibrafdj">
-  <a href="https://ibrafdj.com/" class="font-extrabold text-2xl">
-    
-    <h1>ibrafdj</h1>
-    
-  </a>
-  <button class="mobile-menu-button md:hidden">
-    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
-      <line x1="4" y1="8" x2="20" y2="8" />
-      <line x1="4" y1="16" x2="20" y2="16" />
-    </svg>
-  </button>
-  <ul class="mobile-menu absolute z-10 px-6 pb-6 md:p-0 top-full left-0 w-full md:w-auto md:relative hidden md:flex flex-col md:flex-row items-end md:items-center gap-4 lg:gap-6 bg-white dark:bg-gray-800">
 
-    
-    <li><a href="/blog">Blog</a></li>
-    
-    <li><a href="/project">Projects</a></li>
-    
-    <li><a href="/page/about/">About</a></li>
-    
-    <li><a href="/page/cv.pdf">CV</a></li>
-    
-    <li><a href="https://zcal.co/ibrafdj/meet">Call Me!</a></li>
-    
-
-    
-
-    
-    <li class="grid place-items-center">
-      <span class="open-search inline-block cursor-pointer">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.5"
-          stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-          <circle cx="10" cy="10" r="7" />
-          <line x1="21" y1="21" x2="15" y2="15" />
-        </svg>
-      </span>
-    </li>
-    
-
-    
-    <li class="grid place-items-center">
-      <span class="toggle-dark-mode inline-block cursor-pointer">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="1.5"
-          stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-          <circle cx="12" cy="12" r="3" />
-          <line x1="12" y1="5" x2="12" y2="5.01" />
-          <line x1="17" y1="7" x2="17" y2="7.01" />
-          <line x1="19" y1="12" x2="19" y2="12.01" />
-          <line x1="17" y1="17" x2="17" y2="17.01" />
-          <line x1="12" y1="19" x2="12" y2="19.01" />
-          <line x1="7" y1="17" x2="7" y2="17.01" />
-          <line x1="5" y1="12" x2="5" y2="12.01" />
-          <line x1="7" y1="7" x2="7" y2="7.01" />
-        </svg>
-      </span>
-    </li>
-    
-  </ul>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+<header class="site-bar" id="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="ibrafdj, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><clipPath id="ibra-mark-clip"><circle cx="50" cy="50" r="50"/></clipPath></defs><g clip-path="url(#ibra-mark-clip)"><rect width="100" height="100" fill="#0D3555"/><path d="M0 58 C12 52 26 51 38 55 S62 62 74 59 S94 52 100 54 V100 H0Z" fill="#1A78AE"/></g><rect x="43" y="40" width="14" height="36" rx="7" fill="#FFFFFF"/><circle cx="50" cy="26" r="9" fill="#FFB224"/></svg>
+<span class="wm"><span class="di" aria-hidden="true">i</span>brafdj</span>
+</a>
+    <div class="bar-r">
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/project/" aria-current="page">Projects</a></li>
+          <li><a href="/publications/">Publications</a></li>
+          <li><a href="/page/cv.pdf" class="pill">CV</a></li>
+        </ul>
+      </nav>
+      <button class="theme-t" type="button" data-theme-toggle aria-label="Switch to light mode" title="Switch to light mode"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-sheet" aria-label="Open menu" data-menu-button><svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="sheet" id="menu-sheet" hidden>
+    <nav class="wrap" aria-label="Menu">
+      <a class="big" href="/blog/">Blog</a>
+      <a class="big" href="/project/">Projects</a>
+      <a class="big" href="/publications/">Publications</a>
+      <a class="big" href="/page/cv.pdf">CV</a>
+      <div class="sheet-foot icons">
+        <a href="https://www.linkedin.com/in/ibrafdj/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+        <a href="https://scholar.google.com/citations?user=LwwjG_IAAAAJ" aria-label="Google Scholar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v5"/></svg></a>
+        <a href="https://github.com/ibrafdj" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+        <a href="https://x.com/ibrafdj" aria-label="X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+      </div>
+    </nav>
+  </div>
+  <div class="scrim" hidden data-menu-scrim></div>
 </header>
-<main class="flex-1">
-  
-  
 
-  
-  <div class="relative max-w-5xl mx-auto px-4">
-    <img src="/project/itb-hug.jpg" class="rounded-lg shadow-sm w-full object-contain" />
-    
+    <main id="content" class="on-sky" tabindex="-1">
+<div class="post-page section-project proj has-toc">
+<div class="wrap post-grid">
+  <header class="post-head">
+    <p class="crumbs"><a href="/project/">Projects</a><span aria-hidden="true">/</span></p>
+    <h1>Hybrid Underwater Glider (ITB-HUG)</h1><p class="lede">Navigation, guidance, and control for an AUV that glides to a survey site on little power, then switches to thrusters to survey it.</p><dl class="pfacts">
+  <div><dt>granted Indonesian patents</dt><dd>2</dd></div>
+  <div><dt>maximum cross-track error in a simulated lawnmower survey</dt><dd>6.3 m</dd></div>
+  <div><dt>years on the project, 2019 to 2023</dt><dd>4</dd></div>
+</dl>
+  </header>
+  <aside class="side-col" aria-label="Contents">
+    <div class="side">
+      <p class="t-label muted">Contents</p>
+      <nav aria-label="Contents"><ol class="toc-list" data-toc>
+  <li class="lv2"><a href="#problem" data-id="problem">Problem</a>
+  </li>
+  <li class="lv2"><a href="#solution" data-id="solution">Solution</a>
+  </li>
+  <li class="lv2"><a href="#my-role" data-id="my-role">My role</a>
+  </li>
+  <li class="lv2"><a href="#output" data-id="output">Output</a>
+  </li>
+</ol></nav>
+      <a class="top-link" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Back to top</a>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <div class="mbar" data-toc-bar>
+      <button type="button" aria-expanded="false" aria-controls="toc-drop">
+        <span class="t-label">Contents</span>
+        <span class="cur" data-toc-current data-start="Overview">Overview</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <nav class="drop" id="toc-drop" aria-label="Contents" hidden><ol class="toc-list" data-toc>
+  <li class="lv2"><a href="#problem" data-id="problem">Problem</a>
+  </li>
+  <li class="lv2"><a href="#solution" data-id="solution">Solution</a>
+  </li>
+  <li class="lv2"><a href="#my-role" data-id="my-role">My role</a>
+  </li>
+  <li class="lv2"><a href="#output" data-id="output">Output</a>
+  </li>
+</ol></nav>
+    </div>
+
+    <article class="post-card" id="post">
+      
+<img src="/static/project/itb-hug_hu_eaa100d5645f2505.webp" srcset="/static/project/itb-hug_hu_eaa100d5645f2505.webp 880w, /static/project/itb-hug_hu_9c81aac4c867336e.webp 1760w" sizes="(min-width: 1160px) 880px, 100vw" width="880" height="485" alt="The ITB hybrid underwater glider gliding mid-water in a pool" class="cover" decoding="async">
+      <div class="prose">
+        <h2 id="problem">Problem</h2><p>An AUV on a survey has to trade range for precision. Gliding on buoyancy uses very little power, so a glider can travel far, but it is less precise. Thrusters are precise, but they drain the battery.</p>
+<p>A hybrid underwater glider (HUG) does both. It glides to the survey site, then switches to thrusters to survey it, which stretches how long a mission can last. The ITB-HUG is being developed at <em>Institut Teknologi Bandung</em> (ITB) by the Control and Computer Systems research group (LSKK), for surveys such as bathymetry, mapping the depth of the seabed. For that, it has to follow a planned path accurately in both modes.</p>
+<h2 id="solution">Solution</h2><p>My team and I designed, implemented, and integrated the navigation, guidance, and control systems, all in the Robot Operating System (ROS).</p>
+<p><strong>Navigation</strong> estimates the vehicle&rsquo;s position, orientation, and velocity in real time. An error-state extended Kalman filter fuses an inertial measurement unit (IMU) with a Doppler velocity log (DVL), a depth sensor, an altimeter, and GPS when the vehicle is at the surface, to correct the IMU&rsquo;s drift.</p>
+<p><strong>Guidance</strong> uses a Line-of-Sight algorithm to follow the path between waypoints, and works out the speed, pitch, and heading the vehicle needs.</p>
+<p><strong>Control</strong> turns those commands into actions for every actuator: the main thruster, the buoyancy engine, the moving mass, and the rudder and elevator.</p>
+<p>The pandemic ruled out sea tests, so we tested the systems in Hardware-in-the-Loop Simulation: the software ran on the vehicle&rsquo;s own embedded computers, while the vehicle and the sea around it were simulated. The HUG flew a 1,000 m gliding mission and a 50 × 50 m lawnmower survey with a maximum cross-track error of 6.3 m, within the International Hydrographic Organization&rsquo;s standards for hydrographic surveys.</p>
+<h2 id="my-role">My role</h2><p>This was my final-year capstone project in Electrical Engineering, from 2019 to 2020, supervised by Prof. Bambang Riyanto Trilaksono and Dr. Egi Hidayat.</p>
+<ul>
+<li>Developed the guidance and control systems: Line-of-Sight path following and gain-scheduled PID control.</li>
+<li>Helped a teammate who led the navigation system.</li>
+<li>Deployed the systems with ROS and C++ on UDOO x86 and BeagleBone Black boards, with Arduino Nano boards for low-level control.</li>
+<li>Ran the Hardware-in-the-Loop Simulations in Gazebo and RViz.</li>
+</ul>
+<p>After graduating, I stayed on the project part-time as a research assistant until 2023. I co-invented two patents from this work and handled their writing and registration with ITB&rsquo;s intellectual property office. I also implemented and maintained the guidance system of GaneshBlue, another ITB autonomous underwater glider.</p>
+<h2 id="output">Output</h2>
+<ul class="outputs">
+  <li>
+    <span class="o-kind">Patent, granted in Indonesia</span>
+    <span class="o-text">Apparatus and Method for Actuating a Hybrid Autonomous Underwater Glider and Method for Guiding Its Motion. Issued 11 December 2024.</span><a class="o-ref" href="https://paten.dgip.go.id/#/fp/53616c7465645f5f6a48e11ea7e60ad5458660b048a31e890ea467264e51c2b7">Patent no. IDP000101328</a>
+  </li>
+  <li>
+    <span class="o-kind">Patent, granted in Indonesia</span>
+    <span class="o-text">Navigation System and Method for Determining Position, Orientation, and Velocity Data of a Hybrid Autonomous Underwater Glider. Issued 10 October 2024.</span><a class="o-ref" href="https://paten.dgip.go.id/#/fp/53616c7465645f5f9b69618b4369476829a8b7b8a911a68371ce63df51fa6259">Patent no. IDP000095871</a>
+  </li>
+  <li>
+    <span class="o-kind">Final-year thesis, ITB</span>
+    <span class="o-text">Integration of Guidance and Control System using Path Following Method in Hybrid Underwater Glider. 2020.</span>
+  </li>
+</ul>
+<p class="o-all">All my papers and patents are on the <a href="/publications/">publications page</a>.</p>
+
+
+      </div>
+    </article>
   </div>
-  
-
-  <article class="prose lg:prose-lg mx-auto my-8 dark:prose-dark px-4">
-
-    <h1 class="text-2xl font-bold mb-2">Hybrid Underwater Glider (HUG)</h1>
-    
-
-    
-
-    <p>A HUG can switch between moving in a low-power glide mode and a high-precision propulsion mode. This hybrid movement allows it to maximize its survey duration by first travelling to the survey site in glide mode, then switch to propulsion mode while surveying the site.</p>
-<p>The ITB-HUG is being developed in <em>Institut Teknologi Bandung</em> (ITB) by the Computer &amp; Control Systems research group. In 2019, my team and I joined this project to work on my final undergraduate capstone design project titled &ldquo;Integration of Navigation, Guidance, and Control of Hybrid Underwater Glider&rdquo;.</p>
-<p>Our work focused on the design, implementation, and integration of the navigation, guidance, and control systems for the ITB-HUG, a type of Autonomous Underwater Vehicle (AUV) capable of both gliding and propulsion-based movement. The primary goal was to enable the HUG to conduct autonomous underwater missions, such as bathymetry (underwater mapping), by accurately following a predetermined path. The entire system was developed within the Robot Operating System (ROS) framework, which facilitated modular design and communication between the different software components. We verified the performance of our integrated system through Hardware-in-the-Loop Simulations (HILS), where the control and navigation software ran on the HUG&rsquo;s actual embedded computers while the vehicle&rsquo;s dynamics and the underwater environment were simulated.</p>
-<p>The navigation system&rsquo;s core function is to provide precise real-time estimations of the vehicle&rsquo;s position, orientation, and velocity. To achieve this, we implemented a closed-loop error-state Extended Kalman Filter (EKF). This system fuses data from a primary Inertial Measurement Unit (IMU) with measurements from several supporting sensors, including a Doppler Velocity Log (DVL), a Global Positioning System (GPS) for when the vehicle is surfaced, and a depth sensor. This multi-sensor fusion is critical for correcting the inherent drift of the IMU, ensuring the navigation solution is accurate enough to meet the International Hydrographic Organization&rsquo;s (IHO) standards for hydrographic surveys.</p>
-<p>The guidance and control systems work in tandem to steer the HUG along its mission path. The guidance system uses a Line-of-Sight (LOS) algorithm to generate a path between waypoints and calculates the necessary surge speed, pitch, and yaw angles to follow it. These commands are then sent to the hierarchical control system, which translates them into specific actions for the HUG&rsquo;s actuators, such as the main thruster, buoyancy engine, moving mass, and control surfaces (rudder and elevator). The system was successfully tested in challenging scenarios, including a 1000-meter long gliding mission and a complex 50×50 m^2 lawnmower pattern, demonstrating its effectiveness for bathymetry missions with a maximum cross-track error of 6.269 m in the XY plane and 0.072 m in the XZ plane.</p>
-<p>After graduating in 2020, I continued working in the ITB-HUG project for three years. I co-invented two patents registered in Indonesia based on our work on the ITB-HUG&rsquo;s navigation, guidance, and control systems.</p>
-<!-- [^1]: Heick, T. (2020, June 19). _The Definition of Synchronous Learning_. Retrieved August 5, 2020, from Teach Thought: https://www.teachthought.com/technology/the-definition-of-synchronous-learning/ -->
-
-<div class="px-2 mb-2">
-  
-  <script src="https://giscus.app/client.js"
-    data-repo=""
-    data-repo-id=""
-    data-category=""
-    data-category-id=""
-    data-mapping="pathname"
-    data-strict="0"
-    data-reactions-enabled="1"
-    data-emit-metadata="0"
-    data-input-position="bottom"
-    data-theme="preferred_color_scheme"
-    data-lang="en"
-    crossorigin="anonymous"
-    async>
-  </script>
-  
 </div>
-</article>
+</div>
+<script src="/js/toc.87b4a0f3d6ea4caf66c910b6cc5d5b14f3626875052d846b82a3ae2197ab226bdf9aa21751c0ab5efb7a32fd55fe3688.js" integrity="sha384-h7Sg89bqTK9myRC2zF1bFPNiaHUFLYRrgqOuIZerImvfmqIXUcCrXvt6Mv1V/jaI" crossorigin="anonymous" defer></script>
 
-    </main><footer class="bg-blue-100 dark:bg-gray-900 w-full p-6 flex justify-between items-center">
-  <span class="text-sm font-light">
-    
-    Copyright © 2026 - Ibrahim Fadhil Djauhari · All rights reserved
-    
-  </span>
-  <span onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="p-1 cursor-pointer">
-    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" stroke-width="1.5"
-      stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-      <path d="M18 15l-6 -6l-6 6h12" />
-    </svg>
-  </span>
+    </main><footer class="site-foot on-sky">
+  <div class="wrap">
+    <nav class="foot-links" aria-label="Contact">
+      <a href="mailto:ibrafdj@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/ibrafdj/">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=LwwjG_IAAAAJ">Scholar</a>
+      <a href="https://github.com/ibrafdj">GitHub</a>
+      <a href="/page/cv.pdf">CV</a>
+    </nav>
+    <a class="btn btn--navy btn--up" href="#top">Back to top</a>
+    <small>© 2026 Ibrahim Fadhil Djauhari</small>
+  </div>
 </footer>
+<div class="toast" role="status" aria-live="polite" hidden data-toast></div>
+<script src="/js/site.824fc5b0f488360adf7e8c0a8fff0d057298d09f4fd40f79dbd0ea44870a8b57a0a8b2afccc7c81536b2015f8b59706d.js" integrity="sha384-gk/FsPSINgrffowKj/8NBXKY0J9P1A9529DqRIcKi1egqLKvzMfIFTayAV&#43;LWXBt" crossorigin="anonymous" defer></script>
 
-<div class="search-ui absolute top-0 left-0 w-full h-full bg-white dark:bg-gray-800 hidden">
-  <div class="container max-w-3xl mx-auto p-12">
-    <div class="relative">
-      <div class="my-4 text-center text-2xl font-bold">Search</div>
-
-      <span class="p-2 absolute right-0 top-0 cursor-pointer close-search">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="1.5"
-          stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-          <line x1="18" y1="6" x2="6" y2="18" />
-          <line x1="6" y1="6" x2="18" y2="18" />
-        </svg>
-      </span>
-    </div>
-
-    <input type="search" class="py-2 px-3 w-full dark:text-black border dark:border-transparent"
-      placeholder="Enter search query" />
-
-    <div class="search-results text-lg font-medium my-4 hidden">Results</div>
-    <ul class="search-list my-2">
-
-    </ul>
-
-    <div class="no-results text-center my-8 hidden">
-      <div class="text-xl font-semibold mb-2">No results found</div>
-      <p class="font-light text-sm">Try adjusting your search query</p>
-    </div>
-  </div>
-</div>
-
-
-
-
-
-<script src="https://ibrafdj.com/js/scripts.min.js"></script>
-
-
-
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-B6EJ8EYGWV"></script>
-      <script>
-        var doNotTrack = false;
-        if ( false ) {
-          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
-          var doNotTrack = (dnt == "1" || dnt == "yes");
-        }
-        if (!doNotTrack) {
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-B6EJ8EYGWV');
-        }
-      </script>
-
-
-
-
-<script>
-  
-  const darkmode = document.querySelector('.toggle-dark-mode');
-  function toggleDarkMode() {
-    if (document.documentElement.classList.contains('dark')) {
-      document.documentElement.classList.remove('dark')
-      localStorage.setItem('darkmode', 'light')
-    } else {
-      document.documentElement.classList.add('dark')
-      localStorage.setItem('darkmode', 'dark')
-    }
-  }
-  if (darkmode) {
-    darkmode.addEventListener('click', toggleDarkMode);
-  }
-
-  const darkStorage = localStorage.getItem('darkmode');
-  const isBrowserDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-  if (!darkStorage && isBrowserDark) {
-    document.documentElement.classList.add('dark');
-  }
-
-  if (darkStorage && darkStorage === 'dark') {
-    toggleDarkMode();
-  }
-</script>
-
-
-<script>
-  const mobileMenuButton = document.querySelector('.mobile-menu-button')
-  const mobileMenu = document.querySelector('.mobile-menu')
-  function toggleMenu() {
-    mobileMenu.classList.toggle('hidden');
-    mobileMenu.classList.toggle('flex');
-  }
-  if(mobileMenu && mobileMenuButton){
-    mobileMenuButton.addEventListener('click', toggleMenu)
-  }
-</script>
-</body>
-  
+  </body>
 </html>

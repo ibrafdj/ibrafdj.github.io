@@ -1,0 +1,1 @@
+(()=>{if(navigator.clipboard&&window.isSecureContext)for(let t of document.querySelectorAll(".pubs-cite")){let e=t.textContent;t.hidden=!1,t.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(t.dataset.ref),t.textContent="Copied"}catch(n){t.textContent="Copy failed"}setTimeout(()=>{t.textContent=e},2e3)})}})();

@@ -1,297 +1,215 @@
 <!DOCTYPE html>
-<html lang="en" itemscope itemtype="http://schema.org/WebPage"><head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("ibrafdj-theme")}catch(e){}if(t!=="light"&&t!=="dark")t="dark";d.setAttribute("data-theme",t);document.addEventListener("DOMContentLoaded",function(){var c=t==="dark"?"#061A2B":"#DCEFF6";document.querySelectorAll('meta[name="theme-color"]').forEach(function(m){m.setAttribute("content",c)})})})();</script>
+  <title>AUV that finds and follows subsea cables</title>
+  <meta name="description" content="A real-time system that lets an AUV find, follow, and re-find a subsea cable when its route map is wrong. Tested at sea off Plymouth.">
+  <meta name="author" content="Ibrahim Fadhil Djauhari">
+  <meta name="theme-color" content="#061A2B">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="canonical" href="https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/">
 
-  <link rel="icon" href="/favicon.ico">
 
-  <title>
-  AUV Visual Subsea Cable Tracking - Ibrahim Fadhil Djauhari&#39;s Website
-  </title>
-  <meta name="description" content="Developed real-time AUV system for detecting, following, and searching subsea cables" />
-  <meta name="author" content="Ibrahim Fadhil Djauhari" />
-  <meta name="generator" content="Hugo 0.152.2"><link
-    rel="stylesheet"
-    href="https://ibrafdj.com/css/styles.min.d20deeafd2c323d441e629447ca82590829c6ccff6af17bc72df86b9d4124e0e.css"
-    integrity="sha256-0g3ur9LDI9RB5ilEfKglkIKcbM/2rxe8ct+GudQSTg4="
-    crossorigin="anonymous"
-  />
-  
-  
-
-  <meta property="og:url" content="https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/">
-  <meta property="og:site_name" content="ibrafdj">
-  <meta property="og:title" content="AUV Visual Subsea Cable Tracking">
-  <meta property="og:description" content="Developed real-time AUV system for detecting, following, and searching subsea cables">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="project">
-    <meta property="article:published_time" content="2025-01-01T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-01-01T00:00:00+00:00">
+  <meta name="generator" content="Hugo 0.171.0">
+  <link rel="stylesheet" href="/css/ibrafdj.min.b046c46d833097080a0cbcf42756eadd18ee5fb74daf563c2439c0290ef09f837868adbe1f0bb03863807a771a1a0aaa.css" integrity="sha384-sEbEbYMwlwgKDLz0J1bq3RjuX7dNr1Y8JDnAKQ7wn4N4aK2&#43;HwuwOGOAencaGgqq" crossorigin="anonymous">
+  <link rel="preload" href="/brand/fonts/AlbertSans-Variable.d21f38292efde05927d8100333ecc4c34ccb4fdc9ce41518e984c42dc17d7f2a.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/brand/fonts/Inter-Variable.e8ea8f369c6bdba84b1498c5324060f257e8da97dc0d71e9f6664436de698f0e.woff2" as="font" type="font/woff2" crossorigin>
 
   
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="AUV Visual Subsea Cable Tracking">
-  <meta name="twitter:description" content="Developed real-time AUV system for detecting, following, and searching subsea cables">
+<meta property="og:site_name" content="Ibrahim Fadhil Djauhari">
+<meta property="og:title" content="AUV that finds and follows subsea cables">
+<meta property="og:description" content="A real-time system that lets an AUV find, follow, and re-find a subsea cable when its route map is wrong. Tested at sea off Plymouth.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/">
+<meta property="og:image" content="https://ibrafdj.com/project/auv-visual-subsea-cable-tracking.jpg">
+<meta property="og:image:alt" content="The lab&#39;s Sparus II AUV swimming above a cable laid on the towing tank floor">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2025-01-01T00:00:00Z">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AUV that finds and follows subsea cables">
+<meta name="twitter:description" content="A real-time system that lets an AUV find, follow, and re-find a subsea cable when its route map is wrong. Tested at sea off Plymouth.">
+<meta name="twitter:image" content="https://ibrafdj.com/project/auv-visual-subsea-cable-tracking.jpg">
 
   
-  <meta itemprop="name" content="AUV Visual Subsea Cable Tracking">
-  <meta itemprop="description" content="Developed real-time AUV system for detecting, following, and searching subsea cables">
-  <meta itemprop="datePublished" content="2025-01-01T00:00:00+00:00">
-  <meta itemprop="dateModified" content="2025-01-01T00:00:00+00:00">
-  <meta itemprop="wordCount" content="492">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://ibrafdj.com/#person","@type":"Person","affiliation":{"@type":"CollegeOrUniversity","name":"University of Southampton","url":"https://www.southampton.ac.uk/"},"alternateName":["Ibrahim Djauhari","Ibrahim Fadhil","ibrafdj"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Institut Teknologi Bandung","url":"https://www.itb.ac.id/"},{"@type":"CollegeOrUniversity","name":"University of Southampton","url":"https://www.southampton.ac.uk/"}],"description":"PhD researcher at the University of Southampton","funding":[{"@type":"Grant","funder":[{"@type":"Organization","name":"LPDP (Indonesia Endowment Fund for Education Agency)"},{"@type":"Organization","name":"Southampton Marine and Maritime Institute (SMMI)"},{"@type":"Organization","name":"Sonardyne International Ltd"}],"name":"PhD funding"},{"@type":"Grant","funder":[{"@type":"Organization","name":"LPDP (Indonesia Endowment Fund for Education Agency)"}],"name":"LPDP scholarship, MSc"}],"image":"https://ibrafdj.com/ibra.jpg","jobTitle":"Underwater robotics engineer","knowsAbout":["Underwater robotics","Autonomous underwater vehicles","Subsea cable inspection","Underwater gliders","Remotely operated vehicles"],"name":"Ibrahim Fadhil Djauhari","sameAs":["https://www.linkedin.com/in/ibrafdj/","https://github.com/ibrafdj","https://scholar.google.com/citations?user=LwwjG_IAAAAJ","https://orcid.org/0009-0007-0754-742X","https://ieeexplore.ieee.org/author/977952173915807","https://x.com/ibrafdj"],"url":"https://ibrafdj.com/"},{"@id":"https://ibrafdj.com/#website","@type":"WebSite","alternateName":["ibrafdj","ibrafdj.com"],"inLanguage":["en-GB","id"],"name":"Ibrahim Fadhil Djauhari","publisher":{"@id":"https://ibrafdj.com/#person"},"url":"https://ibrafdj.com/"},{"@id":"https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/#article","@type":"Article","author":{"@id":"https://ibrafdj.com/#person"},"dateModified":"2025-01-01","datePublished":"2025-01-01","description":"A real-time system that lets an AUV find, follow, and re-find a subsea cable when its route map is wrong. Tested at sea off Plymouth.","headline":"AUV that finds and follows subsea cables","image":"https://ibrafdj.com/project/auv-visual-subsea-cable-tracking.jpg","inLanguage":"en-GB","isPartOf":{"@id":"https://ibrafdj.com/#website"},"mainEntityOfPage":"https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/","publisher":{"@id":"https://ibrafdj.com/#person"},"url":"https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/"}]}</script>
 
-  
 
-  
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-B6EJ8EYGWV"></script>
-      <script>
-        var doNotTrack = false;
-        if ( false ) {
-          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
-          var doNotTrack = (dnt == "1" || dnt == "yes");
-        }
-        if (!doNotTrack) {
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-B6EJ8EYGWV');
-        }
-      </script>
 </head>
-<body class="dark:bg-gray-800 dark:text-white relative flex flex-col min-h-screen"><header class="container flex justify-between md:justify-between gap-4 flex-wrap p-6 mx-auto relative max-w-ibrafdj">
-  <a href="https://ibrafdj.com/" class="font-extrabold text-2xl">
-    
-    <h1>ibrafdj</h1>
-    
-  </a>
-  <button class="mobile-menu-button md:hidden">
-    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
-      <line x1="4" y1="8" x2="20" y2="8" />
-      <line x1="4" y1="16" x2="20" y2="16" />
-    </svg>
-  </button>
-  <ul class="mobile-menu absolute z-10 px-6 pb-6 md:p-0 top-full left-0 w-full md:w-auto md:relative hidden md:flex flex-col md:flex-row items-end md:items-center gap-4 lg:gap-6 bg-white dark:bg-gray-800">
 
-    
-    <li><a href="/blog">Blog</a></li>
-    
-    <li><a href="/project">Projects</a></li>
-    
-    <li><a href="/page/about/">About</a></li>
-    
-    <li><a href="/page/cv.pdf">CV</a></li>
-    
-    <li><a href="https://zcal.co/ibrafdj/meet">Call Me!</a></li>
-    
-
-    
-
-    
-    <li class="grid place-items-center">
-      <span class="open-search inline-block cursor-pointer">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke-width="1.5"
-          stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-          <circle cx="10" cy="10" r="7" />
-          <line x1="21" y1="21" x2="15" y2="15" />
-        </svg>
-      </span>
-    </li>
-    
-
-    
-    <li class="grid place-items-center">
-      <span class="toggle-dark-mode inline-block cursor-pointer">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="1.5"
-          stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-          <circle cx="12" cy="12" r="3" />
-          <line x1="12" y1="5" x2="12" y2="5.01" />
-          <line x1="17" y1="7" x2="17" y2="7.01" />
-          <line x1="19" y1="12" x2="19" y2="12.01" />
-          <line x1="17" y1="17" x2="17" y2="17.01" />
-          <line x1="12" y1="19" x2="12" y2="19.01" />
-          <line x1="7" y1="17" x2="7" y2="17.01" />
-          <line x1="5" y1="12" x2="5" y2="12.01" />
-          <line x1="7" y1="7" x2="7" y2="7.01" />
-        </svg>
-      </span>
-    </li>
-    
-  </ul>
-</header>
-<main class="flex-1">
-  
-  
-
-  
-  <div class="relative max-w-5xl mx-auto px-4">
-    <img src="/project/auv-visual-subsea-cable-tracking.jpg" class="rounded-lg shadow-sm w-full object-contain" />
-    
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+<header class="site-bar" id="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="ibrafdj, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><clipPath id="ibra-mark-clip"><circle cx="50" cy="50" r="50"/></clipPath></defs><g clip-path="url(#ibra-mark-clip)"><rect width="100" height="100" fill="#0D3555"/><path d="M0 58 C12 52 26 51 38 55 S62 62 74 59 S94 52 100 54 V100 H0Z" fill="#1A78AE"/></g><rect x="43" y="40" width="14" height="36" rx="7" fill="#FFFFFF"/><circle cx="50" cy="26" r="9" fill="#FFB224"/></svg>
+<span class="wm"><span class="di" aria-hidden="true">i</span>brafdj</span>
+</a>
+    <div class="bar-r">
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/project/" aria-current="page">Projects</a></li>
+          <li><a href="/publications/">Publications</a></li>
+          <li><a href="/page/cv.pdf" class="pill">CV</a></li>
+        </ul>
+      </nav>
+      <button class="theme-t" type="button" data-theme-toggle aria-label="Switch to light mode" title="Switch to light mode"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-sheet" aria-label="Open menu" data-menu-button><svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
   </div>
-  
+  <div class="sheet" id="menu-sheet" hidden>
+    <nav class="wrap" aria-label="Menu">
+      <a class="big" href="/blog/">Blog</a>
+      <a class="big" href="/project/">Projects</a>
+      <a class="big" href="/publications/">Publications</a>
+      <a class="big" href="/page/cv.pdf">CV</a>
+      <div class="sheet-foot icons">
+        <a href="https://www.linkedin.com/in/ibrafdj/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+        <a href="https://scholar.google.com/citations?user=LwwjG_IAAAAJ" aria-label="Google Scholar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v5"/></svg></a>
+        <a href="https://github.com/ibrafdj" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+        <a href="https://x.com/ibrafdj" aria-label="X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+      </div>
+    </nav>
+  </div>
+  <div class="scrim" hidden data-menu-scrim></div>
+</header>
 
-  <article class="prose lg:prose-lg mx-auto my-8 dark:prose-dark px-4">
+    <main id="content" class="on-sky" tabindex="-1">
+<div class="post-page section-project proj has-toc">
+<div class="wrap post-grid">
+  <header class="post-head">
+    <p class="crumbs"><a href="/project/">Projects</a><span aria-hidden="true">/</span></p>
+    <h1>AUV that finds and follows subsea cables</h1><p class="lede">A real-time system that lets an AUV find, follow, and re-find a subsea cable when its route map is wrong. Tested at sea off Plymouth.</p><dl class="pfacts">
+  <div><dt>of the exposed cable inspected at sea</dt><dd>59%</dd></div>
+  <div><dt>more efficient than a lawnmower survey</dt><dd>2.6×</dd></div>
+  <div><dt>days of sea trials off Plymouth</dt><dd>8</dd></div>
+</dl>
+  </header>
+  <aside class="side-col" aria-label="Contents">
+    <div class="side">
+      <p class="t-label muted">Contents</p>
+      <nav aria-label="Contents"><ol class="toc-list" data-toc>
+  <li class="lv2"><a href="#problem" data-id="problem">Problem</a>
+  </li>
+  <li class="lv2"><a href="#solution" data-id="solution">Solution</a>
+  </li>
+  <li class="lv2"><a href="#my-role" data-id="my-role">My role</a>
+  </li>
+  <li class="lv2"><a href="#output" data-id="output">Output</a>
+  </li>
+</ol></nav>
+      <a class="top-link" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Back to top</a>
+    </div>
+  </aside>
 
-    <h1 class="text-2xl font-bold mb-2">AUV Visual Subsea Cable Tracking</h1>
-    
+  <div class="main-col">
+    <div class="mbar" data-toc-bar>
+      <button type="button" aria-expanded="false" aria-controls="toc-drop">
+        <span class="t-label">Contents</span>
+        <span class="cur" data-toc-current data-start="Overview">Overview</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <nav class="drop" id="toc-drop" aria-label="Contents" hidden><ol class="toc-list" data-toc>
+  <li class="lv2"><a href="#problem" data-id="problem">Problem</a>
+  </li>
+  <li class="lv2"><a href="#solution" data-id="solution">Solution</a>
+  </li>
+  <li class="lv2"><a href="#my-role" data-id="my-role">My role</a>
+  </li>
+  <li class="lv2"><a href="#output" data-id="output">Output</a>
+  </li>
+</ol></nav>
+    </div>
 
-    
+    <article class="post-card" id="post">
+      
+<img src="/static/project/auv-visual-subsea-cable-tracking_hu_6cbe12896951d464.webp" srcset="/static/project/auv-visual-subsea-cable-tracking_hu_6cbe12896951d464.webp 880w, /static/project/auv-visual-subsea-cable-tracking_hu_987638c1aa57e88b.webp 1408w" sizes="(min-width: 1160px) 880px, 100vw" width="880" height="495" alt="The lab&#39;s Sparus II AUV swimming above a cable laid on the towing tank floor" class="cover" decoding="async">
+      <div class="prose">
+        <h2 id="problem">Problem</h2><p>Subsea communication cables are the backbone of global data transmission, and they are vulnerable to damage. To inspect one, you first have to find it. The route maps can be metres out, cables shift on the seabed, and sections are buried or hidden. The cable itself is featureless: one stretch looks like any other.</p>
+<p>An AUV with a camera can follow a cable while it sees it. The hard part is what happens when it doesn&rsquo;t. Without a better idea of where the cable runs, the AUV has to fall back on a slow lawnmower survey of the whole area.</p>
+<h2 id="solution">Solution</h2><p>My team and I built a real-time system that lets an AUV search for a cable, follow it, and find it again on its own. It extends the lab&rsquo;s earlier work on autonomous cable monitoring <sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>.</p>
+<p><strong>Follow it while it&rsquo;s visible.</strong> A classifier built on the lab&rsquo;s GeoCLR method finds the cable in each seabed image <sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>. The tracker works out the cable&rsquo;s position and direction and turns them into waypoints, so the AUV follows the cable closely.</p>
 
-    <p>This research project is done with the <a href="https://www.oceanperception.com" target="_blank" rel="noopener">Ocean Perception Lab</a>
- at the University of Southampton. The cover image shows how an AUV can update its estimation of the cable map based on new observations <sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>.</p>
-<p>Our research focuses on developing a comprehensive, real-time system for an Autonomous Underwater Vehicle (AUV) to efficiently search for, detect, and follow subsea communication cables. Given that these cables form the backbone of global data transmission and are vulnerable to damage, our goal is to create a robust inspection method that can handle the significant challenges of the deep-sea environment, such as high uncertainty in cable location, the featureless nature of the cables, and instances where the cable is buried or obscured. Our integrated system allows an AUV to not only track a visible cable using visual data but also to intelligently search for and relocate the cable after losing contact, making long-distance autonomous inspection missions feasible.</p>
-<p>The system combines two key innovations. The first is a real-time visual detection and following algorithm that processes images from an onboard camera<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>. We utilize advanced machine learning classifiers, specifically GeoCLR, which has proven effective at identifying the cable in seafloor imagery with a low rate of false positives. When the cable is detected, the algorithm computes its position and orientation to generate immediate navigational waypoints for the AUV to follow it closely. The second component is a novel search and path estimation method for when the cable is not visible, due to being buried or outside the camera&rsquo;s view <sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup>. This system employs a graph-based Simultaneous Localisation and Mapping (SLAM) approach, which continually updates a map of the cable&rsquo;s route and its uncertainty based on successful observations. This updated map then guides a systematic zig-zag search pattern, significantly improving the AUV&rsquo;s ability to relocate the cable efficiently.</p>
-<p>To address the challenge of matching sensor observations to the featureless cable, we introduced a cable-relative coordinate frame that allows for reliable data association within the SLAM framework. We have rigorously tested our system through simulations using real-world cable routes from surveys off the coast of Oregon and Plymouth. These simulations have demonstrated that our method can consistently observe over 66% of a cable&rsquo;s remaining length even with numerous buried sections and significant initial route uncertainty. During field-tests at sea, the system succesfully observed 60% of a 110-m cable path.</p>
+<figure><img src="/project/auv-visual-subsea-cable-tracking/cable-seabed_hu_5a0ffc2712fc51d5.webp" alt="Seabed images with an orange cable visible" width="1254" height="406" srcset="/project/auv-visual-subsea-cable-tracking/cable-seabed_hu_c7995d3191c203bb.webp 480w, /project/auv-visual-subsea-cable-tracking/cable-seabed_hu_ba0e7f9d93809013.webp 800w, /project/auv-visual-subsea-cable-tracking/cable-seabed_hu_54d4430823d95324.webp 1200w, /project/auv-visual-subsea-cable-tracking/cable-seabed_hu_5a0ffc2712fc51d5.webp 1254w" sizes="(min-width: 1100px) 680px, calc(100vw - 72px)" loading="lazy" decoding="async">
+  <figcaption>What the AUV sees: seabed images with the cable in view.</figcaption>
+</figure>
+<p><strong>Search for it when it&rsquo;s lost.</strong> Every sighting goes into a graph SLAM map of the whole cable route, optimised with g2o <sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup>. The map limits each correction to how far a cable can physically move, and a cable-relative coordinate frame lets the system match new sightings to the right part of a featureless cable. When the cable disappears, the corrected map plans a zig-zag search across the most likely route.</p>
+
+<figure><img src="/project/auv-visual-subsea-cable-tracking/cable-route-map_hu_2aa36747e9974193.webp" alt="Graph SLAM cable route update diagram" width="1056" height="642" srcset="/project/auv-visual-subsea-cable-tracking/cable-route-map_hu_5e225b47d6acfd48.webp 480w, /project/auv-visual-subsea-cable-tracking/cable-route-map_hu_f939ef8f2fede2c8.webp 800w, /project/auv-visual-subsea-cable-tracking/cable-route-map_hu_2aa36747e9974193.webp 1056w" sizes="(min-width: 1100px) 680px, calc(100vw - 72px)" loading="lazy" decoding="async">
+  <figcaption>Each sighting corrects the estimate of the whole cable route.</figcaption>
+</figure>
+<p>We tested it in simulation on real cable routes surveyed off Oregon and Plymouth, then in the University&rsquo;s towing tank, then at sea on the lab&rsquo;s Smarty200, a Sparus II AUV, from Sonardyne&rsquo;s survey vessel Echo Explorer.</p>
+<p>At sea in March 2025, the AUV found the cable despite a deliberate 7.5 m error in its starting map. It inspected up to 59% of the exposed cable on a 120 m route in 12 m of water, and covered it 2.6 times more efficiently than a standard lawnmower survey. In simulation it reached 90.3% coverage.</p>
+<p>Those sea results came with a weak detector. At the trial site it caught only a small share of the cable images, and the onboard CPU took 4.5 s per image. The system still found and followed the cable, which is the point: it doesn&rsquo;t need a perfect detector to work.</p>
+<h2 id="my-role">My role</h2><p>This was my MSc dissertation at the <a href="https://www.oceanperception.com" target="_blank" rel="noopener">Ocean Perception Lab</a>, University of Southampton, supervised by Prof. Blair Thornton. I carried it on as a research assistant and visiting researcher until April 2025.</p>
+<ul>
+<li>Developed the search, tracking, and graph-optimisation software in Python, C++, and ROS.</li>
+<li>Put the cable detector on the AUV with PyTorch, Docker, and a Flask API. Cailei Liang, a PhD student in the lab, trained the model.</li>
+<li>Designed the tracker to run separately from the AUV&rsquo;s own navigation, control, and safety systems and from its cameras. In March 2025 the cameras shut off mid-mission. We restarted them with the mission still running, the tracker carried on without a restart, and it found the cable on the next pass.</li>
+<li>Set up and operated the Smarty200 in eight days of sea trials off Plymouth, four in November 2024 and four in March 2025, and collected about 500 GB of cable images.</li>
+<li>Wrote the papers below. Presented the graph SLAM paper at IEEE Underwater Technology 2025 in Taipei, and the journal paper at IEEE AUV 2026 in Southampton.</li>
+</ul>
+
+<figure><img src="/project/auv-visual-subsea-cable-tracking/cable-plymouth-deck_hu_ef6282e5c4e5b0c.webp" alt="Ibrahim on deck with the AUV before a sea trial off Plymouth" width="1400" height="789" srcset="/project/auv-visual-subsea-cable-tracking/cable-plymouth-deck_hu_b5d4b62776ade5e0.webp 480w, /project/auv-visual-subsea-cable-tracking/cable-plymouth-deck_hu_15cefd044dc728d1.webp 800w, /project/auv-visual-subsea-cable-tracking/cable-plymouth-deck_hu_d90fee4ca2ff791f.webp 1200w, /project/auv-visual-subsea-cable-tracking/cable-plymouth-deck_hu_ef6282e5c4e5b0c.webp 1400w" sizes="(min-width: 1100px) 680px, calc(100vw - 72px)" loading="lazy" decoding="async">
+  <figcaption>On Echo Explorer before a dive off Plymouth.</figcaption>
+</figure>
+<h2 id="output">Output</h2>
+<ul class="outputs">
+  <li>
+    <span class="o-kind">Journal paper, first author</span>
+    <span class="o-text">Autonomous Subsea Cable Search and Tracking With Graph-Optimized Priors and Visual Tracking. IEEE Journal of Oceanic Engineering, 2026.</span><a class="o-ref" href="https://doi.org/10.1109/JOE.2026.3712105">doi: 10.1109/JOE.2026.3712105</a>
+  </li>
+  <li>
+    <span class="o-kind">Conference paper, first author</span>
+    <span class="o-text">Subsea Cable Search and Path Estimation Using Graph SLAM for AUV-Based Inspection. 2025 IEEE Underwater Technology (UT).</span><a class="o-ref" href="https://doi.org/10.1109/UT61067.2025.10947380">doi: 10.1109/UT61067.2025.10947380</a>
+  </li>
+  <li>
+    <span class="o-kind">Conference paper, co-author</span>
+    <span class="o-text">Real-time Subsea Communication Cable Detection for AUV-based Inspection. 2024 IEEE/OES Autonomous Underwater Vehicles Symposium (AUV).</span><a class="o-ref" href="https://doi.org/10.1109/AUV61864.2024.11030782">doi: 10.1109/AUV61864.2024.11030782</a>
+  </li>
+</ul>
+<p class="o-all">All my papers and patents are on the <a href="/publications/">publications page</a>.</p>
+
 <div class="footnotes" role="doc-endnotes">
 <hr>
 <ol>
 <li id="fn:1">
-<p>Thornton, Blair, Bodenmann, Adrian, Massot Campos, Miguel, Simmons, Samuel, Gourvenec, Susan, White, David, Bennets, Tom and Newborough, Darryl (2024) Autonomous robotic monitoring of subsea communication cables. Underwater Defence Technology 2024. 09 - 11 Apr 2024.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+<p>B. Thornton, A. Bodenmann, M. Massot Campos, S. Simmons, S. Gourvenec, D. White, T. Bennetts and D. Newborough, &ldquo;Autonomous robotic monitoring of subsea communication cables,&rdquo; Underwater Defence Technology 2024, April 2024.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
 </li>
 <li id="fn:2">
-<p>A. Bodenmann, I. F. Djauhari, J. Devgon and B. Thornton, &ldquo;Real-time Subsea Communication Cable Detection for AUV-based Inspection,&rdquo; 2024 IEEE/OES Autonomous Underwater Vehicles Symposium (AUV), Boston, MA, USA, 2024, pp. 1-6, doi: 10.1109/AUV61864.2024.11030782.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+<p>A. Bodenmann, I. F. Djauhari, J. Devgon and B. Thornton, &ldquo;Real-time Subsea Communication Cable Detection for AUV-based Inspection,&rdquo; 2024 IEEE/OES Autonomous Underwater Vehicles Symposium (AUV), Boston, MA, USA, 2024, pp. 1–6, doi: <a href="https://doi.org/10.1109/AUV61864.2024.11030782" target="_blank" rel="noopener">10.1109/AUV61864.2024.11030782</a>.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
 </li>
 <li id="fn:3">
-<p>I. F. Djauhari, A. Bodenmann, S. Simmons and B. Thornton, &ldquo;Subsea Cable Search and Path Estimation Using Graph SLAM for AUV-Based Inspection,&rdquo; 2025 IEEE Underwater Technology (UT), Taipei, Taiwan, 2025, pp. 1-6, doi: 10.1109/UT61067.2025.10947380.&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+<p>I. F. Djauhari, A. Bodenmann, S. Simmons and B. Thornton, &ldquo;Subsea Cable Search and Path Estimation Using Graph SLAM for AUV-Based Inspection,&rdquo; 2025 IEEE Underwater Technology (UT), Taipei, Taiwan, 2025, pp. 1–6, doi: <a href="https://doi.org/10.1109/UT61067.2025.10947380" target="_blank" rel="noopener">10.1109/UT61067.2025.10947380</a>.&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
 </li>
 </ol>
 </div>
 
-<div class="px-2 mb-2">
-  
-  <script src="https://giscus.app/client.js"
-    data-repo=""
-    data-repo-id=""
-    data-category=""
-    data-category-id=""
-    data-mapping="pathname"
-    data-strict="0"
-    data-reactions-enabled="1"
-    data-emit-metadata="0"
-    data-input-position="bottom"
-    data-theme="preferred_color_scheme"
-    data-lang="en"
-    crossorigin="anonymous"
-    async>
-  </script>
-  
-</div>
-</article>
-
-    </main><footer class="bg-blue-100 dark:bg-gray-900 w-full p-6 flex justify-between items-center">
-  <span class="text-sm font-light">
-    
-    Copyright © 2026 - Ibrahim Fadhil Djauhari · All rights reserved
-    
-  </span>
-  <span onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="p-1 cursor-pointer">
-    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" stroke-width="1.5"
-      stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-      <path d="M18 15l-6 -6l-6 6h12" />
-    </svg>
-  </span>
-</footer>
-
-<div class="search-ui absolute top-0 left-0 w-full h-full bg-white dark:bg-gray-800 hidden">
-  <div class="container max-w-3xl mx-auto p-12">
-    <div class="relative">
-      <div class="my-4 text-center text-2xl font-bold">Search</div>
-
-      <span class="p-2 absolute right-0 top-0 cursor-pointer close-search">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="1.5"
-          stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-          <line x1="18" y1="6" x2="6" y2="18" />
-          <line x1="6" y1="6" x2="18" y2="18" />
-        </svg>
-      </span>
-    </div>
-
-    <input type="search" class="py-2 px-3 w-full dark:text-black border dark:border-transparent"
-      placeholder="Enter search query" />
-
-    <div class="search-results text-lg font-medium my-4 hidden">Results</div>
-    <ul class="search-list my-2">
-
-    </ul>
-
-    <div class="no-results text-center my-8 hidden">
-      <div class="text-xl font-semibold mb-2">No results found</div>
-      <p class="font-light text-sm">Try adjusting your search query</p>
-    </div>
+      </div>
+    </article>
   </div>
 </div>
+</div>
+<script src="/js/toc.87b4a0f3d6ea4caf66c910b6cc5d5b14f3626875052d846b82a3ae2197ab226bdf9aa21751c0ab5efb7a32fd55fe3688.js" integrity="sha384-h7Sg89bqTK9myRC2zF1bFPNiaHUFLYRrgqOuIZerImvfmqIXUcCrXvt6Mv1V/jaI" crossorigin="anonymous" defer></script>
 
+    </main><footer class="site-foot on-sky">
+  <div class="wrap">
+    <nav class="foot-links" aria-label="Contact">
+      <a href="mailto:ibrafdj@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/ibrafdj/">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=LwwjG_IAAAAJ">Scholar</a>
+      <a href="https://github.com/ibrafdj">GitHub</a>
+      <a href="/page/cv.pdf">CV</a>
+    </nav>
+    <a class="btn btn--navy btn--up" href="#top">Back to top</a>
+    <small>© 2026 Ibrahim Fadhil Djauhari</small>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite" hidden data-toast></div>
+<script src="/js/site.824fc5b0f488360adf7e8c0a8fff0d057298d09f4fd40f79dbd0ea44870a8b57a0a8b2afccc7c81536b2015f8b59706d.js" integrity="sha384-gk/FsPSINgrffowKj/8NBXKY0J9P1A9529DqRIcKi1egqLKvzMfIFTayAV&#43;LWXBt" crossorigin="anonymous" defer></script>
 
-
-
-
-<script src="https://ibrafdj.com/js/scripts.min.js"></script>
-
-
-
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-B6EJ8EYGWV"></script>
-      <script>
-        var doNotTrack = false;
-        if ( false ) {
-          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
-          var doNotTrack = (dnt == "1" || dnt == "yes");
-        }
-        if (!doNotTrack) {
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-B6EJ8EYGWV');
-        }
-      </script>
-
-
-
-
-<script>
-  
-  const darkmode = document.querySelector('.toggle-dark-mode');
-  function toggleDarkMode() {
-    if (document.documentElement.classList.contains('dark')) {
-      document.documentElement.classList.remove('dark')
-      localStorage.setItem('darkmode', 'light')
-    } else {
-      document.documentElement.classList.add('dark')
-      localStorage.setItem('darkmode', 'dark')
-    }
-  }
-  if (darkmode) {
-    darkmode.addEventListener('click', toggleDarkMode);
-  }
-
-  const darkStorage = localStorage.getItem('darkmode');
-  const isBrowserDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-  if (!darkStorage && isBrowserDark) {
-    document.documentElement.classList.add('dark');
-  }
-
-  if (darkStorage && darkStorage === 'dark') {
-    toggleDarkMode();
-  }
-</script>
-
-
-<script>
-  const mobileMenuButton = document.querySelector('.mobile-menu-button')
-  const mobileMenu = document.querySelector('.mobile-menu')
-  function toggleMenu() {
-    mobileMenu.classList.toggle('hidden');
-    mobileMenu.classList.toggle('flex');
-  }
-  if(mobileMenu && mobileMenuButton){
-    mobileMenuButton.addEventListener('click', toggleMenu)
-  }
-</script>
-</body>
-  
+  </body>
 </html>

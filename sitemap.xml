@@ -2,62 +2,55 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://ibrafdj.com/project/robotics-team-ebdesk/</loc>
+    <lastmod>2025-11-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/</loc>
+    <lastmod>2025-01-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ibrafdj.com/project/rov-shipwreck-mapping/</loc>
+    <lastmod>2025-09-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ibrafdj.com/project/itb-hug/</loc>
+    <lastmod>2020-01-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://ibrafdj.com/blog/</loc>
-    <lastmod>2026-05-05T00:00:00+07:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/tags/english/</loc>
-    <lastmod>2026-05-05T00:00:00+07:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/tags/highlight/</loc>
     <lastmod>2026-05-05T00:00:00+07:00</lastmod>
   </url><url>
     <loc>https://ibrafdj.com/</loc>
     <lastmod>2026-05-05T00:00:00+07:00</lastmod>
   </url><url>
-    <loc>https://ibrafdj.com/tags/professional/</loc>
-    <lastmod>2026-05-05T00:00:00+07:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/tags/</loc>
-    <lastmod>2026-05-05T00:00:00+07:00</lastmod>
-  </url><url>
     <loc>https://ibrafdj.com/blog/tracing-patterns-behind-suspected-chinese-uuv-findings-in-indonesia/</loc>
     <lastmod>2026-05-05T00:00:00+07:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/tags/indonesian/</loc>
-    <lastmod>2026-04-27T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://ibrafdj.com/blog/tracing-patterns-behind-suspected-chinese-uuv-findings-in-indonesia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://ibrafdj.com/blog/menelusuri-pola-penemuan-terduga-uuv-tiongkok-di-indonesia/"
+                />
   </url><url>
     <loc>https://ibrafdj.com/blog/menelusuri-pola-penemuan-terduga-uuv-tiongkok-di-indonesia/</loc>
     <lastmod>2026-04-27T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://ibrafdj.com/blog/tracing-patterns-behind-suspected-chinese-uuv-findings-in-indonesia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://ibrafdj.com/blog/menelusuri-pola-penemuan-terduga-uuv-tiongkok-di-indonesia/"
+                />
   </url><url>
     <loc>https://ibrafdj.com/project/</loc>
-    <lastmod>2025-09-24T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/project/rov-shipwreck-mapping/</loc>
-    <lastmod>2025-09-24T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/</loc>
-    <lastmod>2025-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/highlight/engineer/</loc>
-    <lastmod>2025-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/highlight/</loc>
-    <lastmod>2025-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/highlight/operator/</loc>
-    <lastmod>2025-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/highlight/researcher/</loc>
-    <lastmod>2025-01-01T00:00:00+00:00</lastmod>
+    <lastmod>2025-11-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ibrafdj.com/blog/penelitian-lautan-impian/</loc>
     <lastmod>2024-12-31T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/blog/kenapa-zahra/</loc>
-    <lastmod>2024-07-23T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/tags/personal/</loc>
-    <lastmod>2024-07-23T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ibrafdj.com/blog/membedah-essay-personal-statement/</loc>
     <lastmod>2023-12-26T00:00:00+00:00</lastmod>
@@ -68,13 +61,6 @@
     <loc>https://ibrafdj.com/blog/kuliah-online-adaptasi-atau-mati/</loc>
     <lastmod>2020-08-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://ibrafdj.com/project/itb-hug/</loc>
-    <lastmod>2020-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ibrafdj.com/page/about/</loc>
-  </url><url>
-    <loc>https://ibrafdj.com/categories/</loc>
-  </url><url>
-    <loc>https://ibrafdj.com/page/</loc>
+    <loc>https://ibrafdj.com/publications/</loc>
   </url>
 </urlset>

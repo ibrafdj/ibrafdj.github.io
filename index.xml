@@ -1,110 +1,101 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>ibrafdj</title>
-    <link>https://ibrafdj.com/</link>
-    <description>Recent content on ibrafdj</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Tue, 05 May 2026 00:00:00 +0700</lastBuildDate>
-    <atom:link href="https://ibrafdj.com/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Tracing Patterns Behind Suspected Chinese UUV Findings in Indonesia</title>
-      <link>https://ibrafdj.com/blog/tracing-patterns-behind-suspected-chinese-uuv-findings-in-indonesia/</link>
-      <pubDate>Tue, 05 May 2026 00:00:00 +0700</pubDate>
-      <guid>https://ibrafdj.com/blog/tracing-patterns-behind-suspected-chinese-uuv-findings-in-indonesia/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;Note: &lt;strong&gt;This article is accompanied by an &lt;a href=&#34;https://ibrafdj.com/uuv-discoveries-map-indonesia/&#34;&gt;interactive map&lt;/a&gt;&#xD;&#xA;!&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Baca artikel ini dalam &lt;a href=&#34;https://ibrafdj.com/blog/menelusuri-pola-penemuan-terduga-uuv-tiongkok-di-indonesia/&#34;&gt;Bahasa Indonesia&lt;/a&gt;&#xD;&#xA;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Four years ago, when I applied for the Indonesia Endowment Fund for Education Agency (LPDP) scholarship for my master&amp;rsquo;s studies, I wrote about the state of Indonesia&amp;rsquo;s underwater security:&lt;/p&gt;&#xA;&#xA;&lt;figure &gt;&lt;img style=&#34;display: block; margin-left: auto; margin-right: auto;&#34; src=&#34;https://ibrafdj.com/blog/uuv-discoveries/essay_lpdp_2022.png&#34;&gt;&#xA;&#x9;&#x9;&#xA;&#x9;&#x9;&#x9;&lt;figcaption style=&#34;text-align: center;&#34;&gt;Excerpt from my application essay for the LPDP master&amp;rsquo;s scholarship (2022)&lt;/figcaption&gt;&#xA;&#x9;&#x9;&lt;/figure&gt;&#xA;&lt;p&gt;Fast forward four years later, to three weeks ago. On Monday, April 6, 2026, a device suspected to be a Chinese Autonomous/Unmanned Underwater Vehicle (AUV/UUV) was discovered off the island of Gili Trawangan, Lombok.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Menelusuri Pola Penemuan Terduga UUV Tiongkok di Indonesia</title>
-      <link>https://ibrafdj.com/blog/menelusuri-pola-penemuan-terduga-uuv-tiongkok-di-indonesia/</link>
-      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/blog/menelusuri-pola-penemuan-terduga-uuv-tiongkok-di-indonesia/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;Catatan: &lt;strong&gt;Tulisan ini disertai dengan sebuah &lt;a href=&#34;https://ibrafdj.com/uuv-discoveries-map-indonesia/?lang=id&#34;&gt;peta interaktif&lt;/a&gt;&#xD;&#xA;!&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Read this article in &lt;a href=&#34;https://ibrafdj.com/blog/tracing-patterns-behind-suspected-chinese-uuv-findings-in-indonesia&#34;&gt;English&lt;/a&gt;&#xD;&#xA;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Empat tahun yang lalu, saat aku mendaftar beasiswa LPDP untuk kuliah S2, aku menuliskan tentang kondisi keamanan bawah laut Indonesia:&lt;/p&gt;&#xA;&#xA;&lt;figure &gt;&lt;img style=&#34;display: block; margin-left: auto; margin-right: auto;&#34; src=&#34;https://ibrafdj.com/blog/uuv-discoveries/essay_lpdp_2022.png&#34;&gt;&#xA;&#x9;&#x9;&#xA;&#x9;&#x9;&#x9;&lt;figcaption style=&#34;text-align: center;&#34;&gt;Potongan dari esai komitmenku saat pendaftaran beasiswa LPDP S2 (2022)&lt;/figcaption&gt;&#xA;&#x9;&#x9;&lt;/figure&gt;&#xA;&lt;p&gt;Fast forward 4 years later, to three weeks ago. Pada hari Senin, 6 April 2026, telah ditemukan wahana yang diduga Autonomous/Unmanned Underwater Vehicle (AUV/UUV) milik Tiongkok di pulau Gili Trawangan, Lombok.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Shipwreck Mapping using ROV</title>
-      <link>https://ibrafdj.com/project/rov-shipwreck-mapping/</link>
-      <pubDate>Wed, 24 Sep 2025 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/project/rov-shipwreck-mapping/</guid>
-      <description>&lt;p&gt;This project, part of a joint research mission between Rovostech with Bandung Institute of Technology (ITB), focused on developing and applying ROV-based photogrammetry methods for mapping underwater archaeological sites. The primary objective was to acquire high-resolution visual data of sunken shipwrecks (KM Posso and KM Tabularasa) at 30m depths, enabling detailed 3D reconstruction for maritime archaeology.&lt;/p&gt;&#xA;&lt;p&gt;The operation utilized the battery-powered ROVOCEAN, a observation-class ROV rated at 150m depth modified with a high-resolution stereo GoPro payload, additional lighting, and a USBL transponder for sub-meter position tracking. The survey plan involved navigating the ROV in a systematic lawn-mower pattern at a close distance to capture high-overlap imagery required for photogrammetric processing. This procedure was executed from a surface support vessel in challenging open-sea conditions near Pramuka Island.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AUV Visual Subsea Cable Tracking</title>
-      <link>https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/</link>
-      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/</guid>
-      <description>&lt;p&gt;This research project is done with the &lt;a href=&#34;https://www.oceanperception.com&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Ocean Perception Lab&lt;/a&gt;&#xD;&#xA; at the University of Southampton. The cover image shows how an AUV can update its estimation of the cable map based on new observations &lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Our research focuses on developing a comprehensive, real-time system for an Autonomous Underwater Vehicle (AUV) to efficiently search for, detect, and follow subsea communication cables. Given that these cables form the backbone of global data transmission and are vulnerable to damage, our goal is to create a robust inspection method that can handle the significant challenges of the deep-sea environment, such as high uncertainty in cable location, the featureless nature of the cables, and instances where the cable is buried or obscured. Our integrated system allows an AUV to not only track a visible cable using visual data but also to intelligently search for and relocate the cable after losing contact, making long-distance autonomous inspection missions feasible.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Engineer</title>
-      <link>https://ibrafdj.com/highlight/engineer/</link>
-      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/highlight/engineer/</guid>
-      <description>&lt;p&gt;I integrate Electrical, Software, and Marine engineering to develop full-stack robotics systems. My expertise span embedded systems, GNC (guidance, navigation, and control), SLAM, and computer vision.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Operator</title>
-      <link>https://ibrafdj.com/highlight/operator/</link>
-      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/highlight/operator/</guid>
-      <description>&lt;p&gt;I operate robots such as Autonomous Underwater Vehicles (AUVs) and Remotely Operated Vehicles (ROVs) in the field, with three succesful missions at sea across Indonesia and the UK.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Researcher</title>
-      <link>https://ibrafdj.com/highlight/researcher/</link>
-      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/highlight/researcher/</guid>
-      <description>&lt;p&gt;I build innovative robotics systems and produce novel insights from field data, validated by two patents registered and two published academic papers.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Penelitian, Lautan, dan Impian: Pengalaman Disertasi S2 di Inggris</title>
-      <link>https://ibrafdj.com/blog/penelitian-lautan-impian/</link>
-      <pubDate>Tue, 31 Dec 2024 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/blog/penelitian-lautan-impian/</guid>
-      <description>&lt;!-- Tulisan tentang pengalaman disertasi S2 di University of Southampton, Inggris. Isinya bukan teknis.&#xD;&#xA;&#xD;&#xA;Aku nulis ini karena pengalamannya unik dari sebelum, selama, dan setelah pengerjaan disertasinya.&#xD;&#xA;&#xD;&#xA;Dengan tulisan ini aku mau menginspirasi orang2 untuk idealis dalam ngerjain skripsi/tesis/disertasinya. *Go above and beyond*! --&gt;&#xD;&#xA;&lt;p&gt;Kita tidak bisa tau kapan kesempatan emas akan datang.&lt;/p&gt;&#xA;&lt;p&gt;Yang bisa kita lakukan hanyalah bersiap, mengasah diri, merangkul risiko, dan memastikan saat pintu itu terbuka, kita siap melangkah masuk.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kenapa Zahra?</title>
-      <link>https://ibrafdj.com/blog/kenapa-zahra/</link>
-      <pubDate>Tue, 23 Jul 2024 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/blog/kenapa-zahra/</guid>
-      <description>&lt;p&gt;&amp;ldquo;Kenapa aku memilih Zahra Khairunnisa?&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;Kenapa aku bisa yakin untuk menghabiskan sisa umurku dengan Zahra setelah mengenalnya selama hampir empat tahun?&lt;/p&gt;&#xA;&lt;p&gt;Ribuan kata bisa kutuliskan untuk menjawab pertanyaan tersebut. Tapi saat berpikir tentang Zahra, dua kata pertama yang muncul di pikiranku adalah &lt;strong&gt;altruis&lt;/strong&gt; dan &lt;strong&gt;idealis&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;altruis&#34;&gt;Altruis&lt;/h2&gt;&#xA;&#xA;&lt;figure &gt;&lt;img style=&#34;display: block; margin-left: auto; margin-right: auto;&#34; src=&#34;images/zahra_kampung.jpg&#34;&gt;&#xA;&#x9;&#x9;&#xA;&#x9;&#x9;&#x9;&lt;figcaption style=&#34;text-align: center;&#34;&gt;Zahra menyusuri kampung kota di Jakarta&lt;/figcaption&gt;&#xA;&#x9;&#x9;&lt;/figure&gt;&#xA;&lt;p&gt;Aku percaya manusia adalah mahluk yang egois. Secara sadar maupun tidak sadar, kita memiliki kebutuhan untuk bertahan hidup. Di lain sisi, jumlah sumber daya di dunia sangatlah terbatas. Maka, kita pasti cenderung mementingkan kebutuhan diri (egois) dibanding kebutuhan bersama (altruis).&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Membedah Contoh Essay Personal Statement untuk Kuliah ke Luar Negeri</title>
-      <link>https://ibrafdj.com/blog/membedah-essay-personal-statement/</link>
-      <pubDate>Tue, 26 Dec 2023 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/blog/membedah-essay-personal-statement/</guid>
-      <description>&lt;p&gt;Selama menulis essay &lt;em&gt;Personal Statement&lt;/em&gt;-ku untuk mendaftar S2 ke luar negeri, aku belajar dari beragam sumber di internet. Namun, satu sumber yang paling banyak membantuku adalah tulisan &lt;a href=&#34;https://eugenielai.github.io/posts/another-annotated-sop.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Another Annotated Example: CS PhD Statement of Purpose&lt;/a&gt;&#xD;&#xA;. Di tulisan tersebut, Eugenie Y. Lai menunjukkan &lt;strong&gt;pertimbangan&lt;/strong&gt; dan &lt;strong&gt;pemikirannya&lt;/strong&gt; dalam &lt;strong&gt;setiap paragraf&lt;/strong&gt; essay &lt;em&gt;Statement of Purpose&lt;/em&gt; yang ia tulis.&lt;/p&gt;&#xA;&lt;p&gt;Sayangnya, aku sama sekali tidak menemukan tulisan yang membedah essay &lt;em&gt;Personal Statement&lt;/em&gt; atau &lt;em&gt;Statement of Purpose&lt;/em&gt; dalam bahasa Indonesia. Mayoritas tulisan yang membahas topik ini bentuknya sebatas &lt;em&gt;Tips and Tricks&lt;/em&gt; untuk menulis essay. Sudah ada beberapa video di Youtube yang membedah essay pendaftaran kuliah ke luar negeri, namun menurutku format video kurang pantas untuk dijadikan &lt;strong&gt;referensi dalam penulisan essay&lt;/strong&gt;. Media tertulis lebih memudahkan untuk dikonsumsi berkali-kali dan untuk dipelajari bagian-bagian tertentu saja.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Merakit Rangkaian, Mengarungi Lautan</title>
-      <link>https://ibrafdj.com/blog/merakit-rangkaian-mengarungi-lautan/</link>
-      <pubDate>Thu, 07 Sep 2023 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/blog/merakit-rangkaian-mengarungi-lautan/</guid>
-      <description>&lt;figure &gt;&lt;img style=&#34;display: block; margin-left: auto; margin-right: auto;&#34; src=&#34;images/LOA.jpg&#34;&gt;&#xA;&#x9;&#x9;&#xA;&#x9;&#x9;&#x9;&lt;figcaption style=&#34;text-align: center;&#34;&gt;&lt;i&gt;Umm, I can explain.&lt;/i&gt;&lt;/figcaption&gt;&#xA;&#x9;&#x9;&lt;/figure&gt;&#xA;&lt;p&gt;&lt;em&gt;I know what you&amp;rsquo;re (probably) thinking&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Kenapa seorang Ibrahim Fadhil Djauhari, yang kuliah S1 &lt;em&gt;&lt;strong&gt;Electrical Engineering&lt;/strong&gt;&lt;/em&gt; dan kerja di bidang &lt;em&gt;&lt;strong&gt;Software Engineering&lt;/strong&gt;&lt;/em&gt;, malah lanjut kuliah S2 di bidang &lt;em&gt;&lt;strong&gt;Maritime Engineering?&lt;/strong&gt;&lt;/em&gt;?&lt;/p&gt;&#xA;&lt;p&gt;Jika kalian ingin jawaban yang singkat, jawabannya adalah karena aku ingin mendalami bidang &lt;em&gt;&lt;strong&gt;underwater robotics&lt;/strong&gt;&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Kalau jawaban panjangnya? &lt;em&gt;Well, I&amp;rsquo;m glad you asked because that&amp;rsquo;s precisely why I wrote this post.&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kuliah Online: Adaptasi atau Mati</title>
-      <link>https://ibrafdj.com/blog/kuliah-online-adaptasi-atau-mati/</link>
-      <pubDate>Wed, 12 Aug 2020 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/blog/kuliah-online-adaptasi-atau-mati/</guid>
-      <description>&lt;p&gt;&lt;em&gt;Tidak ada yang bisa memprediksi&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Bahwa dunia akan terguncang oleh pandemi&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Seluruh aspek kehidupan terancam oleh disrupsi&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Dan satu-satunya jalan untuk bertahan adalah adaptasi&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Lalu, apa kabar dengan dunia pendidikan?&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Saat kebiasaan lama dihadapi tantangan zaman&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Apakah benar sudah tidak ada harapan?&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Saat taruhannya adalah generasi masa depan&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;narasi&#34;&gt;Narasi&lt;/h2&gt;&#xA;&lt;p&gt;Alarm berdering kencang, menandakan pagi hari yang telah datang. Dengan berat hati dan energi, kamu perlahan terbangun dari rasa kantuk yang mendalam. Kehangatan sinar mentari dan kemerduan kicauan burung pada pagi hari menyambut mu dengan kesegaran batu untuk mulai beraktivitas.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hybrid Underwater Glider (HUG)</title>
-      <link>https://ibrafdj.com/project/itb-hug/</link>
-      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/project/itb-hug/</guid>
-      <description>&lt;p&gt;A HUG can switch between moving in a low-power glide mode and a high-precision propulsion mode. This hybrid movement allows it to maximize its survey duration by first travelling to the survey site in glide mode, then switch to propulsion mode while surveying the site.&lt;/p&gt;&#xA;&lt;p&gt;The ITB-HUG is being developed in &lt;em&gt;Institut Teknologi Bandung&lt;/em&gt; (ITB) by the Computer &amp;amp; Control Systems research group. In 2019, my team and I joined this project to work on my final undergraduate capstone design project titled &amp;ldquo;Integration of Navigation, Guidance, and Control of Hybrid Underwater Glider&amp;rdquo;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>About</title>
-      <link>https://ibrafdj.com/page/about/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/page/about/</guid>
-      <description>&lt;figure &gt;&lt;img style=&#34;display: block; margin-left: auto; margin-right: auto;&#34; src=&#34;https://ibrafdj.com/ibra.jpg&#34;&gt;&#xA;&#x9;&#x9;&#xA;&#x9;&#x9;&#x9;&lt;figcaption style=&#34;text-align: center;&#34;&gt;Ibrahim Fadhil Djauhari&lt;/figcaption&gt;&#xA;&#x9;&#x9;&lt;/figure&gt;&#xA;&lt;p&gt;I am a Robotics Engineer based in Indonesia with five years of experience in end-to-end mobile robot development, taking novel research concepts into optimised field-tested systems. I have proven expertise in developing ROS-based systems for navigation, sensor fusion, computer vision, and SLAM, validated by two patents and two academic publications. I specialise in the research and development of Autonomous Underwater Vehicles (AUVs).&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>ibrafdj</title>
+		<link>https://ibrafdj.com/</link>
+		<description>Recent content on ibrafdj</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 05 May 2026 00:00:00 +0700</lastBuildDate>
+		
+			<atom:link href="https://ibrafdj.com/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Building and leading a robotics team from zero</title>
+				<link>https://ibrafdj.com/project/robotics-team-ebdesk/</link>
+				<pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/project/robotics-team-ebdesk/</guid>
+				<description>&lt;h2 id=&#34;problem&#34;&gt;Problem&lt;/h2&gt;&lt;p&gt;Until late 2025, the eBdesk group was a software, data, and AI company. In November 2025, I was hired as Lead Robotics Engineer to build the company&amp;rsquo;s first robotics team. My task was to build the company&amp;rsquo;s hardware R&amp;amp;D capabilities: its technology, people, way of working, and project portfolio.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-i-did&#34;&gt;What I did&lt;/h2&gt;&lt;h3 id=&#34;defined-the-teams-scope&#34;&gt;Defined the team&amp;rsquo;s scope&lt;/h3&gt;&lt;p&gt;The products of a brand-new team in an existing company can&amp;rsquo;t stand alone. They must add value to the company&amp;rsquo;s existing product and client portfolio. So I evaluated the company&amp;rsquo;s strengths and weaknesses, then defined four core capabilities for the team:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AUV that finds and follows subsea cables</title>
+				<link>https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/</link>
+				<pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/</guid>
+				<description>&lt;h2 id=&#34;problem&#34;&gt;Problem&lt;/h2&gt;&lt;p&gt;Subsea communication cables are the backbone of global data transmission, and they are vulnerable to damage. To inspect one, you first have to find it. The route maps can be metres out, cables shift on the seabed, and sections are buried or hidden. The cable itself is featureless: one stretch looks like any other.&lt;/p&gt;&#xA;&lt;p&gt;An AUV with a camera can follow a cable while it sees it. The hard part is what happens when it doesn&amp;rsquo;t. Without a better idea of where the cable runs, the AUV has to fall back on a slow lawnmower survey of the whole area.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Shipwreck mapping with an ROV</title>
+				<link>https://ibrafdj.com/project/rov-shipwreck-mapping/</link>
+				<pubDate>Wed, 24 Sep 2025 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/project/rov-shipwreck-mapping/</guid>
+				<description>&lt;h2 id=&#34;problem&#34;&gt;Problem&lt;/h2&gt;&lt;p&gt;This mission set out to build detailed 3D models of shipwrecks for maritime archaeology. The sites lie in open sea off Pramuka Island, in the Seribu Islands north of Jakarta. The main target, the wreck of KM Posso, sits at 30 m.&lt;/p&gt;&#xA;&lt;p&gt;Divers can reach that depth, but only for about 30 minutes at a time, and the currents there are strong. The boat also had no exact position for the wreck.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Hybrid Underwater Glider (ITB-HUG)</title>
+				<link>https://ibrafdj.com/project/itb-hug/</link>
+				<pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/project/itb-hug/</guid>
+				<description>&lt;h2 id=&#34;problem&#34;&gt;Problem&lt;/h2&gt;&lt;p&gt;An AUV on a survey has to trade range for precision. Gliding on buoyancy uses very little power, so a glider can travel far, but it is less precise. Thrusters are precise, but they drain the battery.&lt;/p&gt;&#xA;&lt;p&gt;A hybrid underwater glider (HUG) does both. It glides to the survey site, then switches to thrusters to survey it, which stretches how long a mission can last. The ITB-HUG is being developed at &lt;em&gt;Institut Teknologi Bandung&lt;/em&gt; (ITB) by the Control and Computer Systems research group (LSKK), for surveys such as bathymetry, mapping the depth of the seabed. For that, it has to follow a planned path accurately in both modes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tracing Patterns Behind Suspected Chinese UUV Findings in Indonesia</title>
+				<link>https://ibrafdj.com/blog/tracing-patterns-behind-suspected-chinese-uuv-findings-in-indonesia/</link>
+				<pubDate>Tue, 05 May 2026 00:00:00 +0700</pubDate>
+				<guid>https://ibrafdj.com/blog/tracing-patterns-behind-suspected-chinese-uuv-findings-in-indonesia/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Note: &lt;strong&gt;This article is accompanied by an &lt;a href=&#34;https://ibrafdj.com/uuv-discoveries-map-indonesia/&#34;&gt;interactive map&lt;/a&gt;!&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Four years ago, when I applied for the Indonesia Endowment Fund for Education Agency (LPDP) scholarship for my master&amp;rsquo;s studies, I wrote about the state of Indonesia&amp;rsquo;s underwater security:&lt;/p&gt;&#xA;&#xD;&#xA;&lt;figure&gt;&lt;img src=&#34;https://ibrafdj.com/blog/uuv-discoveries/essay_lpdp_2022.png&#34; alt=&#34;Excerpt from my application essay for the LPDP master’s scholarship (2022)&#34; width=&#34;1224&#34; height=&#34;703&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xD;&#xA;  &lt;figcaption&gt;Excerpt from my application essay for the LPDP master&amp;rsquo;s scholarship (2022)&lt;/figcaption&gt;&#xD;&#xA;&lt;/figure&gt;&#xD;&#xA;&lt;p&gt;Fast forward four years later, to three weeks ago. On Monday, April 6, 2026, a device suspected to be a Chinese-made Autonomous/Unmanned Underwater Vehicle (AUV/UUV) was discovered off the island of Gili Trawangan, Lombok.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Menelusuri Pola Penemuan Terduga UUV Tiongkok di Indonesia</title>
+				<link>https://ibrafdj.com/blog/menelusuri-pola-penemuan-terduga-uuv-tiongkok-di-indonesia/</link>
+				<pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/blog/menelusuri-pola-penemuan-terduga-uuv-tiongkok-di-indonesia/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Catatan: &lt;strong&gt;Tulisan ini disertai dengan sebuah &lt;a href=&#34;https://ibrafdj.com/uuv-discoveries-map-indonesia/?lang=id&#34;&gt;peta interaktif&lt;/a&gt;!&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Empat tahun yang lalu, saat aku mendaftar beasiswa LPDP untuk kuliah S2, aku menuliskan tentang kondisi keamanan bawah laut Indonesia:&lt;/p&gt;&#xA;&#xD;&#xA;&lt;figure&gt;&lt;img src=&#34;https://ibrafdj.com/blog/uuv-discoveries/essay_lpdp_2022.png&#34; alt=&#34;Potongan dari esai komitmenku saat pendaftaran beasiswa LPDP S2 (2022)&#34; width=&#34;1224&#34; height=&#34;703&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xD;&#xA;  &lt;figcaption&gt;Potongan dari esai komitmenku saat pendaftaran beasiswa LPDP S2 (2022)&lt;/figcaption&gt;&#xD;&#xA;&lt;/figure&gt;&#xD;&#xA;&lt;p&gt;Fast forward 4 years later, to three weeks ago. Pada hari Senin, 6 April 2026, telah ditemukan wahana yang diduga Autonomous/Unmanned Underwater Vehicle (AUV/UUV) milik Tiongkok di pulau Gili Trawangan, Lombok.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Penelitian, Lautan, dan Impian: Pengalaman Disertasi S2 di Inggris</title>
+				<link>https://ibrafdj.com/blog/penelitian-lautan-impian/</link>
+				<pubDate>Tue, 31 Dec 2024 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/blog/penelitian-lautan-impian/</guid>
+				<description>&lt;!-- Tulisan tentang pengalaman disertasi S2 di University of Southampton, Inggris. Isinya bukan teknis.&#xD;&#xA;&#xD;&#xA;Aku nulis ini karena pengalamannya unik dari sebelum, selama, dan setelah pengerjaan disertasinya.&#xD;&#xA;&#xD;&#xA;Dengan tulisan ini aku mau menginspirasi orang2 untuk idealis dalam ngerjain skripsi/tesis/disertasinya. *Go above and beyond*! --&gt;&#xD;&#xA;&lt;p&gt;Kita tidak bisa tau kapan kesempatan emas akan datang.&lt;/p&gt;&#xA;&lt;p&gt;Yang bisa kita lakukan hanyalah bersiap, mengasah diri, merangkul risiko, dan memastikan saat pintu itu terbuka, kita siap melangkah masuk.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Kenapa Zahra?</title>
+				<link>https://ibrafdj.com/blog/kenapa-zahra/</link>
+				<pubDate>Tue, 23 Jul 2024 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/blog/kenapa-zahra/</guid>
+				<description>&lt;p&gt;&amp;ldquo;Kenapa aku memilih Zahra Khairunnisa?&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;Kenapa aku bisa yakin untuk menghabiskan sisa umurku dengan Zahra setelah mengenalnya selama hampir empat tahun?&lt;/p&gt;&#xA;&lt;p&gt;Ribuan kata bisa kutuliskan untuk menjawab pertanyaan tersebut. Tapi saat berpikir tentang Zahra, dua kata pertama yang muncul di pikiranku adalah &lt;strong&gt;altruis&lt;/strong&gt; dan &lt;strong&gt;idealis&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;altruis&#34;&gt;Altruis&lt;/h2&gt;&#xD;&#xA;&lt;figure&gt;&lt;img src=&#34;https://ibrafdj.com/blog/kenapa-zahra/images/zahra_kampung_hu_9041a14fa2a08fdc.webp&#34; alt=&#34;Zahra menyusuri kampung kota di Jakarta&#34; width=&#34;1200&#34; height=&#34;1600&#34; srcset=&#34;https://ibrafdj.com/blog/kenapa-zahra/images/zahra_kampung_hu_6cd15656372dca3f.webp 480w, https://ibrafdj.com/blog/kenapa-zahra/images/zahra_kampung_hu_d95221a5023b901a.webp 800w, https://ibrafdj.com/blog/kenapa-zahra/images/zahra_kampung_hu_9041a14fa2a08fdc.webp 1200w&#34; sizes=&#34;(min-width: 1100px) 680px, calc(100vw - 72px)&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xD;&#xA;  &lt;figcaption&gt;Zahra menyusuri kampung kota di Jakarta&lt;/figcaption&gt;&#xD;&#xA;&lt;/figure&gt;&#xD;&#xA;&lt;p&gt;Aku percaya manusia adalah makhluk yang egois. Secara sadar maupun tidak sadar, kita memiliki kebutuhan untuk bertahan hidup. Di lain sisi, jumlah sumber daya di dunia sangatlah terbatas. Maka, kita pasti cenderung mementingkan kebutuhan diri (egois) dibanding kebutuhan bersama (altruis).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Membedah Contoh Essay Personal Statement untuk Kuliah ke Luar Negeri</title>
+				<link>https://ibrafdj.com/blog/membedah-essay-personal-statement/</link>
+				<pubDate>Tue, 26 Dec 2023 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/blog/membedah-essay-personal-statement/</guid>
+				<description>&lt;p&gt;Selama menulis essay &lt;em&gt;Personal Statement&lt;/em&gt;-ku untuk mendaftar S2 ke luar negeri, aku belajar dari beragam sumber di internet. Namun, satu sumber yang paling banyak membantuku adalah tulisan &lt;a href=&#34;https://eugenielai.github.io/posts/another-annotated-sop.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Another Annotated Example: CS PhD Statement of Purpose&lt;/a&gt;. Di tulisan tersebut, Eugenie Y. Lai menunjukkan &lt;strong&gt;pertimbangan&lt;/strong&gt; dan &lt;strong&gt;pemikirannya&lt;/strong&gt; dalam &lt;strong&gt;setiap paragraf&lt;/strong&gt; essay &lt;em&gt;Statement of Purpose&lt;/em&gt; yang ia tulis.&lt;/p&gt;&#xA;&lt;p&gt;Sayangnya, aku sama sekali tidak menemukan tulisan yang membedah essay &lt;em&gt;Personal Statement&lt;/em&gt; atau &lt;em&gt;Statement of Purpose&lt;/em&gt; dalam bahasa Indonesia. Mayoritas tulisan yang membahas topik ini bentuknya sebatas &lt;em&gt;Tips and Tricks&lt;/em&gt; untuk menulis essay. Sudah ada beberapa video di YouTube yang membedah essay pendaftaran kuliah ke luar negeri, namun menurutku format video kurang pantas untuk dijadikan &lt;strong&gt;referensi dalam penulisan essay&lt;/strong&gt;. Media tertulis lebih memudahkan untuk dikonsumsi berkali-kali dan untuk dipelajari bagian-bagian tertentu saja.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Merakit Rangkaian, Mengarungi Lautan</title>
+				<link>https://ibrafdj.com/blog/merakit-rangkaian-mengarungi-lautan/</link>
+				<pubDate>Thu, 07 Sep 2023 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/blog/merakit-rangkaian-mengarungi-lautan/</guid>
+				<description>&lt;figure&gt;&lt;img src=&#34;https://ibrafdj.com/blog/merakit-rangkaian-mengarungi-lautan/images/LOA_hu_9a70ea5451bd7a38.webp&#34; alt=&#34;Umm, I can explain&#34; width=&#34;1310&#34; height=&#34;228&#34; srcset=&#34;https://ibrafdj.com/blog/merakit-rangkaian-mengarungi-lautan/images/LOA_hu_fde78945ec91606a.webp 480w, https://ibrafdj.com/blog/merakit-rangkaian-mengarungi-lautan/images/LOA_hu_900015ba905dc309.webp 800w, https://ibrafdj.com/blog/merakit-rangkaian-mengarungi-lautan/images/LOA_hu_5c746eaa24e271c.webp 1200w, https://ibrafdj.com/blog/merakit-rangkaian-mengarungi-lautan/images/LOA_hu_9a70ea5451bd7a38.webp 1310w&#34; sizes=&#34;(min-width: 1100px) 680px, calc(100vw - 72px)&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xD;&#xA;  &lt;figcaption&gt;&lt;i&gt;Umm, I can explain.&lt;/i&gt;&lt;/figcaption&gt;&#xD;&#xA;&lt;/figure&gt;&#xD;&#xA;&lt;p&gt;&lt;em&gt;I know what you&amp;rsquo;re (probably) thinking&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Kenapa seorang Ibrahim Fadhil Djauhari, yang kuliah S1 &lt;em&gt;&lt;strong&gt;Electrical Engineering&lt;/strong&gt;&lt;/em&gt; dan kerja di bidang &lt;em&gt;&lt;strong&gt;Software Engineering&lt;/strong&gt;&lt;/em&gt;, malah lanjut kuliah S2 di bidang &lt;em&gt;&lt;strong&gt;Maritime Engineering?&lt;/strong&gt;&lt;/em&gt;?&lt;/p&gt;&#xA;&lt;p&gt;Jika kalian ingin jawaban yang singkat, jawabannya adalah karena aku ingin mendalami bidang &lt;em&gt;&lt;strong&gt;underwater robotics&lt;/strong&gt;&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Kalau jawaban panjangnya? &lt;em&gt;Well, I&amp;rsquo;m glad you asked because that&amp;rsquo;s precisely why I wrote this post.&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Kuliah Online: Adaptasi atau Mati</title>
+				<link>https://ibrafdj.com/blog/kuliah-online-adaptasi-atau-mati/</link>
+				<pubDate>Wed, 12 Aug 2020 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/blog/kuliah-online-adaptasi-atau-mati/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Tidak ada yang bisa memprediksi&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Bahwa dunia akan terguncang oleh pandemi&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Seluruh aspek kehidupan terancam oleh disrupsi&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Dan satu-satunya jalan untuk bertahan adalah adaptasi&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Lalu, apa kabar dengan dunia pendidikan?&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Saat kebiasaan lama dihadapi tantangan zaman&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Apakah benar sudah tidak ada harapan?&lt;/em&gt;&lt;br&gt;&#xA;&lt;em&gt;Saat taruhannya adalah generasi masa depan&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;narasi&#34;&gt;Narasi&lt;/h2&gt;&lt;p&gt;Alarm berdering kencang, menandakan pagi hari yang telah datang. Dengan berat hati dan energi, kamu perlahan terbangun dari rasa kantuk yang mendalam. Kehangatan sinar mentari dan kemerduan kicauan burung pada pagi hari menyambut mu dengan kesegaran batu untuk mulai beraktivitas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Publications</title>
+				<link>https://ibrafdj.com/publications/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/publications/</guid>
+				<description></description>
+			</item>
+	</channel>
 </rss>

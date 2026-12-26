@@ -1,33 +1,45 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Projects on ibrafdj</title>
-    <link>https://ibrafdj.com/project/</link>
-    <description>Recent content in Projects on ibrafdj</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Wed, 24 Sep 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://ibrafdj.com/project/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Shipwreck Mapping using ROV</title>
-      <link>https://ibrafdj.com/project/rov-shipwreck-mapping/</link>
-      <pubDate>Wed, 24 Sep 2025 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/project/rov-shipwreck-mapping/</guid>
-      <description>&lt;p&gt;This project, part of a joint research mission between Rovostech with Bandung Institute of Technology (ITB), focused on developing and applying ROV-based photogrammetry methods for mapping underwater archaeological sites. The primary objective was to acquire high-resolution visual data of sunken shipwrecks (KM Posso and KM Tabularasa) at 30m depths, enabling detailed 3D reconstruction for maritime archaeology.&lt;/p&gt;&#xA;&lt;p&gt;The operation utilized the battery-powered ROVOCEAN, a observation-class ROV rated at 150m depth modified with a high-resolution stereo GoPro payload, additional lighting, and a USBL transponder for sub-meter position tracking. The survey plan involved navigating the ROV in a systematic lawn-mower pattern at a close distance to capture high-overlap imagery required for photogrammetric processing. This procedure was executed from a surface support vessel in challenging open-sea conditions near Pramuka Island.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AUV Visual Subsea Cable Tracking</title>
-      <link>https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/</link>
-      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/</guid>
-      <description>&lt;p&gt;This research project is done with the &lt;a href=&#34;https://www.oceanperception.com&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Ocean Perception Lab&lt;/a&gt;&#xD;&#xA; at the University of Southampton. The cover image shows how an AUV can update its estimation of the cable map based on new observations &lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Our research focuses on developing a comprehensive, real-time system for an Autonomous Underwater Vehicle (AUV) to efficiently search for, detect, and follow subsea communication cables. Given that these cables form the backbone of global data transmission and are vulnerable to damage, our goal is to create a robust inspection method that can handle the significant challenges of the deep-sea environment, such as high uncertainty in cable location, the featureless nature of the cables, and instances where the cable is buried or obscured. Our integrated system allows an AUV to not only track a visible cable using visual data but also to intelligently search for and relocate the cable after losing contact, making long-distance autonomous inspection missions feasible.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hybrid Underwater Glider (HUG)</title>
-      <link>https://ibrafdj.com/project/itb-hug/</link>
-      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
-      <guid>https://ibrafdj.com/project/itb-hug/</guid>
-      <description>&lt;p&gt;A HUG can switch between moving in a low-power glide mode and a high-precision propulsion mode. This hybrid movement allows it to maximize its survey duration by first travelling to the survey site in glide mode, then switch to propulsion mode while surveying the site.&lt;/p&gt;&#xA;&lt;p&gt;The ITB-HUG is being developed in &lt;em&gt;Institut Teknologi Bandung&lt;/em&gt; (ITB) by the Computer &amp;amp; Control Systems research group. In 2019, my team and I joined this project to work on my final undergraduate capstone design project titled &amp;ldquo;Integration of Navigation, Guidance, and Control of Hybrid Underwater Glider&amp;rdquo;.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Projects on ibrafdj</title>
+		<link>https://ibrafdj.com/project/</link>
+		<description>Recent content in Projects on ibrafdj</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 21 Nov 2025 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ibrafdj.com/project/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Building and leading a robotics team from zero</title>
+				<link>https://ibrafdj.com/project/robotics-team-ebdesk/</link>
+				<pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/project/robotics-team-ebdesk/</guid>
+				<description>&lt;h2 id=&#34;problem&#34;&gt;Problem&lt;/h2&gt;&lt;p&gt;Until late 2025, the eBdesk group was a software, data, and AI company. In November 2025, I was hired as Lead Robotics Engineer to build the company&amp;rsquo;s first robotics team. My task was to build the company&amp;rsquo;s hardware R&amp;amp;D capabilities: its technology, people, way of working, and project portfolio.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-i-did&#34;&gt;What I did&lt;/h2&gt;&lt;h3 id=&#34;defined-the-teams-scope&#34;&gt;Defined the team&amp;rsquo;s scope&lt;/h3&gt;&lt;p&gt;The products of a brand-new team in an existing company can&amp;rsquo;t stand alone. They must add value to the company&amp;rsquo;s existing product and client portfolio. So I evaluated the company&amp;rsquo;s strengths and weaknesses, then defined four core capabilities for the team:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AUV that finds and follows subsea cables</title>
+				<link>https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/</link>
+				<pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/project/auv-visual-subsea-cable-tracking/</guid>
+				<description>&lt;h2 id=&#34;problem&#34;&gt;Problem&lt;/h2&gt;&lt;p&gt;Subsea communication cables are the backbone of global data transmission, and they are vulnerable to damage. To inspect one, you first have to find it. The route maps can be metres out, cables shift on the seabed, and sections are buried or hidden. The cable itself is featureless: one stretch looks like any other.&lt;/p&gt;&#xA;&lt;p&gt;An AUV with a camera can follow a cable while it sees it. The hard part is what happens when it doesn&amp;rsquo;t. Without a better idea of where the cable runs, the AUV has to fall back on a slow lawnmower survey of the whole area.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Shipwreck mapping with an ROV</title>
+				<link>https://ibrafdj.com/project/rov-shipwreck-mapping/</link>
+				<pubDate>Wed, 24 Sep 2025 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/project/rov-shipwreck-mapping/</guid>
+				<description>&lt;h2 id=&#34;problem&#34;&gt;Problem&lt;/h2&gt;&lt;p&gt;This mission set out to build detailed 3D models of shipwrecks for maritime archaeology. The sites lie in open sea off Pramuka Island, in the Seribu Islands north of Jakarta. The main target, the wreck of KM Posso, sits at 30 m.&lt;/p&gt;&#xA;&lt;p&gt;Divers can reach that depth, but only for about 30 minutes at a time, and the currents there are strong. The boat also had no exact position for the wreck.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Hybrid Underwater Glider (ITB-HUG)</title>
+				<link>https://ibrafdj.com/project/itb-hug/</link>
+				<pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+				<guid>https://ibrafdj.com/project/itb-hug/</guid>
+				<description>&lt;h2 id=&#34;problem&#34;&gt;Problem&lt;/h2&gt;&lt;p&gt;An AUV on a survey has to trade range for precision. Gliding on buoyancy uses very little power, so a glider can travel far, but it is less precise. Thrusters are precise, but they drain the battery.&lt;/p&gt;&#xA;&lt;p&gt;A hybrid underwater glider (HUG) does both. It glides to the survey site, then switches to thrusters to survey it, which stretches how long a mission can last. The ITB-HUG is being developed at &lt;em&gt;Institut Teknologi Bandung&lt;/em&gt; (ITB) by the Control and Computer Systems research group (LSKK), for surveys such as bathymetry, mapping the depth of the seabed. For that, it has to follow a planned path accurately in both modes.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
